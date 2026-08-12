@@ -1,0 +1,133 @@
+# Checklist de Temas — Pipeline ANAC (Câmara + Senado)
+
+Total de temas na base `Monitoramento_Consolidado.xlsx`: **125**
+
+Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords.json`); `[ ]` = pendente.
+
+| Status | Tema | Proposições na base atual |
+|---|---|---|
+| [x] | Abertura/Expansão de Mercado | 12 |
+| [x] | Acessibilidade | 81 |
+| [x] | Acidentes Aéreos | 17 |
+| [ ] | Acordo Aéreo | 5 |
+| [ ] | Acordo Comercial | 2 |
+| [ ] | Acordo sobre Serviços Aéreos | 11 |
+| [ ] | Administração Pública | 11 |
+| [ ] | Aeroclubes | 5 |
+| [ ] | Aeroporto | 234 |
+| [ ] | Aeródromos | 16 |
+| [ ] | Agências Reguladoras | 58 |
+| [ ] | APAC | 2 |
+| [ ] | Audiência Pública | 143 |
+| [ ] | Autorização Eletrônica de Viagem (AEV) | 2 |
+| [ ] | Aviação agrícola | 3 |
+| [ ] | Aviação Elétrica (eVTOLs) | 6 |
+| [ ] | Aviação ilegal | 3 |
+| [ ] | Aviação Regional | 60 |
+| [ ] | AVSEC | 8 |
+| [ ] | Aéreas | 1 |
+| [ ] | Bagagem | 68 |
+| [ ] | Balonismo | 14 |
+| [ ] | Cabotagem | 18 |
+| [ ] | Cancelamento de voo | 9 |
+| [ ] | Carreira da Regulação | 2 |
+| [ ] | cobrança de tarifas de armazenagem, remoção e capatazia sobre cargas importadas e exportadas | 2 |
+| [ ] | Codeshare | 1 |
+| [ ] | Combate a Pedofilia | 2 |
+| [ ] | Concessões | 41 |
+| [ ] | Contratação de seguro viagem INTERNACIONAL | 1 |
+| [ ] | CPI | 8 |
+| [ ] | CPMI-INSS | 9 |
+| [ ] | Criação de empresa pública | 1 |
+| [ ] | Criação de Programa Especial para regularização de dívidas fiscais | 2 |
+| [ ] | Criação de subcomissão | 1 |
+| [ ] | Crise humanitária dos Yanomami | 1 |
+| [ ] | Desembarque de cargas especiais | 3 |
+| [ ] | Direitos do Consumidor | 14 |
+| [ ] | Direitos do Passageiro | 25 |
+| [ ] | Drones | 32 |
+| [ ] | Efeito Estufa | 2 |
+| [ ] | Embarque Armado | 10 |
+| [ ] | Embraer | 1 |
+| [ ] | Embratur | 2 |
+| [ ] | Empresas aéreas | 12 |
+| [ ] | Enchentes no RS | 2 |
+| [ ] | Fadiga | 1 |
+| [ ] | Fingers | 3 |
+| [ ] | Fiscalização | 20 |
+| [ ] | FNAC | 18 |
+| [ ] | Fora de competência | 2 |
+| [ ] | FUNGETUR | 1 |
+| [ ] | Gratuidade | 24 |
+| [ ] | Homenagens | 12 |
+| [ ] | Indicação de Diretor | 11 |
+| [ ] | INFRAERO | 2 |
+| [ ] | Infraestrutura | 7 |
+| [ ] | Instalações Aeroportuárias | 8 |
+| [ ] | Instituição de Protocolo Nacional de Controle de Aeronaves de Alto Risco Estratégico (PNCAARE) | 1 |
+| [ ] | IPVA de aeronaves | 6 |
+| [ ] | Isenção das taxas de pouso, taxa de permanência e taxa de pátio, | 1 |
+| [ ] | Isenções e incentivos fiscais  - CIAS AÉREAS | 1 |
+| [ ] | LAI | 4 |
+| [ ] | Lei Ingride Guimarães | 3 |
+| [ ] | Low Cost | 1 |
+| [ ] | Manutenção de Aeroclubes | 1 |
+| [ ] | Marcação de assento | 10 |
+| [ ] | Moçao de Aplausos/Louvor | 3 |
+| [ ] | Moçao de Repúdio | 5 |
+| [ ] | Moção de Apelo | 6 |
+| [ ] | Operação Rastreio | 1 |
+| [ ] | Organização de grandes eventos | 3 |
+| [ ] | Orçamento | 27 |
+| [ ] | Paraquedismo | 1 |
+| [ ] | Passageiro indisciplinado | 7 |
+| [ ] | Passagem Aérea | 44 |
+| [ ] | PATEN | 3 |
+| [ ] | Perda de bem | 1 |
+| [ ] | PERSE | 3 |
+| [ ] | Pessoas desaparecidas | 1 |
+| [ ] | Plano de trabalho do MPOR | 4 |
+| [ ] | Plano Diretor | 3 |
+| [ ] | Pouso da aeronave estrangeira | 43 |
+| [ ] | Pouso e decolagem na Amazônia Legal | 4 |
+| [ ] | PPA 2024/2027 | 1 |
+| [ ] | Prestação de Serviço Público | 2 |
+| [ ] | Processos Judiciais | 10 |
+| [ ] | PROCON | 1 |
+| [ ] | Programa de Fidelidade/Milhagem | 14 |
+| [ ] | Programa VOA BRASIL | 7 |
+| [ ] | Proibição de celelares para funcionários | 2 |
+| [ ] | Proteção à Mulher | 2 |
+| [ ] | Quantitativo de pessoal ANAC | 1 |
+| [ ] | Querosene de Aviação (QAV) | 6 |
+| [ ] | RBAC 153 e 154 | 3 |
+| [ ] | Reforma Tributária | 7 |
+| [ ] | Registro de Aeronave | 2 |
+| [ ] | Regulamentação de profissão | 15 |
+| [ ] | Regulamentação de profissão de Aeronauta; Cabotagem | 1 |
+| [ ] | Regulação | 13 |
+| [ ] | Resolução 400 | 39 |
+| [ ] | SAF - Combustíveis do Futuro | 1 |
+| [ ] | Segurança de Voo | 12 |
+| [ ] | Segurança do Aeroporto | 8 |
+| [ ] | Segurança Operacional | 21 |
+| [ ] | Serviço de Turismo | 4 |
+| [ ] | Serviços aéreos | 34 |
+| [ ] | Sistema de Segurança e Controle do transporte aéreo | 2 |
+| [ ] | Slots | 3 |
+| [ ] | Sustentabilidade | 6 |
+| [ ] | Sustentabilidade/Tarifas/taxas | 1 |
+| [ ] | Tarifa Aeroportuária | 5 |
+| [ ] | Tarifa Emergencial | 2 |
+| [ ] | Tarifas/Taxas | 8 |
+| [ ] | TEA | 12 |
+| [ ] | TFAC | 8 |
+| [ ] | Transporte de pets | 80 |
+| [ ] | Tripulação estrangeira  (emergência ou calamidade pública) | 1 |
+| [ ] | Tripulação estrangeira (emergência ou calamidade pública) | 2 |
+| [ ] | Tromboembolismo | 3 |
+| [ ] | Turismo | 4 |
+| [ ] | Táxi aéreo | 2 |
+| [ ] | Visita Técnica | 4 |
+| [ ] | VOEPASS | 38 |
+| [ ] | Voo Livre | 1 |

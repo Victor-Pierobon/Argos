@@ -1,0 +1,24 @@
+# Cache local (dados baixados das APIs -- ~1,5GB, regenerável via preaquecer_textos.py + main.py)
+cache/
+__pycache__/
+**/__pycache__/
+
+# Logs de execução
+*.log
+
+# Documentação interna de handoff entre sessões (histórico de decisões de trabalho,
+# não documentação pública do projeto -- ver README.md)
+HANDOFF.md
+
+# Planilhas piloto por tema (scratch, regenerável rodando main.py de novo)
+Monitoramento_Piloto_*.xlsx
+
+# Planilhas de dados (curadoria manual e base histórica -- não versionadas no git,
+# manter backup separado)
+Monitoramento_ANAC_Definitivo.xlsx
+Monitoramento_Consolidado.xlsx
+
+# Ambiente virtual Python
+venv/
+.venv/
+env/
