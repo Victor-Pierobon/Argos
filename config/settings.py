@@ -11,7 +11,13 @@ ANOS = ANOS_COMPLETO
 TIPOS_CAMARA_PROJETOS = ["PL", "PLP", "PEC", "MPV", "PDL", "PDC", "PLV"]
 # Requerimentos de informação: instrumento só da Câmara (RIC não existe como sigla no Senado).
 TIPOS_CAMARA_REQUERIMENTOS = ["RIC"]
-TIPOS_CAMARA = TIPOS_CAMARA_PROJETOS + TIPOS_CAMARA_REQUERIMENTOS
+# Mensagens presidenciais: como submete tratados internacionais (ex.: acordos bilaterais/
+# multilaterais de aviação) ao Congresso -- documento irmão do PDL/PDC que aprova o
+# tratado, com ementa igual/quase igual. Adicionado em 2026-08-12 depois de descobrir que
+# CD|MSC 1253/2024 (Acordo OMC de Comércio de Aeronaves Civis) estava na base manual mas
+# nunca era encontrado pelo pipeline por falta desse tipo no escopo -- ver HANDOFF.md.
+TIPOS_CAMARA_MENSAGENS = ["MSC"]
+TIPOS_CAMARA = TIPOS_CAMARA_PROJETOS + TIPOS_CAMARA_REQUERIMENTOS + TIPOS_CAMARA_MENSAGENS
 
 # --- Tipos de proposição buscados no Senado, por ano ---
 # PLS/PDC/PDS/PLC foram descontinuadas em 2018-12-31; PDL (unificado) começou em 2018-08-02.

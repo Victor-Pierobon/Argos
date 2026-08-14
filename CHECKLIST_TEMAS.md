@@ -9,9 +9,8 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | Abertura/Expansão de Mercado | 12 |
 | [x] | Acessibilidade | 81 |
 | [x] | Acidentes Aéreos | 17 |
-| [ ] | Acordo Aéreo | 5 |
-| [ ] | Acordo Comercial | 2 |
-| [ ] | Acordo sobre Serviços Aéreos | 11 |
+| [x] | Acordo Aéreo (inclui ex-"Acordo sobre Serviços Aéreos", temas mesclados em 2026-08-12 -- mesmo vocabulário real) | 16 |
+| [x] | Acordo Comercial | 2 |
 | [ ] | Administração Pública | 11 |
 | [ ] | Aeroclubes | 5 |
 | [ ] | Aeroporto | 234 |

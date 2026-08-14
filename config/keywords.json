@@ -86,5 +86,28 @@
       "acordos de céu aberto",
       "expansão mercado aéreo"
     ]
+  },
+  "Acordo Comercial": {
+    "status": "concluido",
+    "keywords": [
+      "acordo comercial de aviação",
+      "comércio de aeronaves",
+      "comércio de aeronaves civis",
+      "tratado de serviços",
+      "acordo internacional"
+    ]
+  },
+  "Acordo Aéreo": {
+    "status": "concluido",
+    "keywords": [
+      "acordo de serviços aéreos",
+      "acordo de transporte aéreo",
+      "sobre serviços aéreos",
+      "sobre transporte aéreo",
+      "acordo bilateral de aviação",
+      "direitos de tráfego aéreo",
+      "liberdades do ar",
+      "reciprocidade aérea"
+    ]
   }
 }

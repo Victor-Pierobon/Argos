@@ -18,7 +18,7 @@ pip install -r requirements.txt
 ## 2. Baixar o universo de proposições (rodar uma vez)
 
 Antes de rodar qualquer tema, é preciso povoar o cache local com todas as
-proposições em escopo (Câmara: PL, PLP, PEC, MPV, PDL, PDC, PLV, RIC; Senado: mesmo
+proposições em escopo (Câmara: PL, PLP, PEC, MPV, PDL, PDC, PLV, RIC, MSC; Senado: mesmo
 conjunto + REQ, objetivo="Iniciadora"; anos 2015–2026 — configurável em
 `config/settings.py`).
 
@@ -119,6 +119,38 @@ Dicas de precisão (ver `HANDOFF.md`, seção 2, para o histórico completo):
    de 52 colunas — copiar linha a linha preserva os valores).
 5. Marcar `"status": "concluido"` no tema em `config/keywords.json` e `[x]` na linha
    correspondente de `CHECKLIST_TEMAS.md`.
+
+## 6. Trabalhando com outra pessoa
+
+O código (`config/`, `fontes/`, `core/`, `main.py`, `preaquecer_textos.py`,
+`CHECKLIST_TEMAS.md`) está no git — clonar o repositório é suficiente para isso. Três
+coisas **não** estão no git (ver `.gitignore`) e precisam ser copiadas manualmente
+(pen drive, drive compartilhado, etc.) para a segunda pessoa não precisar refazer do
+zero:
+
+- **`cache/`** (~850MB) — resultado do pré-aquecimento (seção 2). Copiar evita as
+  30-80h de download; sem ele, `preaquecer_textos.py` builda tudo de novo do zero (é
+  seguro rodar em paralelo em duas máquinas, cada uma com seu próprio cache, mas é
+  trabalho duplicado à toa já que o cache é idêntico para as duas).
+- **`Monitoramento_Consolidado.xlsx`** — base histórica usada pelo dedup
+  (`core/dedup.py`); sem ela, tudo aparece como "novo" mesmo o que já estava
+  monitorado.
+- **`Monitoramento_ANAC_Definitivo.xlsx`** — planilha mestra com o que já foi
+  curado. Copiar o estado atual antes da outra pessoa começar, senão o trabalho dela
+  não tem como saber o que já está aprovado.
+
+**Dividir o trabalho por tema** (evita as duas pessoas mexendo na mesma planilha ao
+mesmo tempo): escolher temas `[ ]` diferentes em `CHECKLIST_TEMAS.md`. Como esse
+arquivo e `config/keywords.json` estão no git, dá pra usar commit+push pra "reservar"
+um tema (marcar `"status": "em_andamento"` e commitar antes de começar a rodar) e
+`git pull` pra ver o que a outra pessoa já pegou.
+
+**Mesclar os resultados**: como `Monitoramento_ANAC_Definitivo.xlsx` não está no git
+(propositalmente — é dado curado manualmente, não código), as duas pessoas vão acabar
+com cópias divergentes do arquivo. Mais simples: uma pessoa fica como dona da cópia
+canônica; a outra manda só o `Monitoramento_Piloto_<Tema>.xlsx` já curado (passo 2-3
+da seção 5) de volta pra ela copiar as linhas na master, em vez de cada uma mesclando
+na própria cópia da Definitiva.
 
 ## Estrutura do projeto
 
