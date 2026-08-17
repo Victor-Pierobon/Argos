@@ -11,17 +11,17 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | Acidentes Aéreos | 17 |
 | [x] | Acordo Aéreo (inclui ex-"Acordo sobre Serviços Aéreos", temas mesclados em 2026-08-12 -- mesmo vocabulário real) | 16 |
 | [x] | Acordo Comercial | 2 |
-| [ ] | Administração Pública | 11 |
-| [ ] | Aeroclubes | 5 |
-| [ ] | Aeroporto | 234 |
-| [ ] | Aeródromos | 16 |
-| [ ] | Agências Reguladoras | 58 |
-| [ ] | APAC | 2 |
+| [x] | Administração Pública | 11 |
+| [x] | Aeroclubes (inclui "Manutenção de Aeroclubes", temas mesclados em 2026-08-14 -- mesmo vocabulário real) | 6 |
+| [x] | Aeroporto | 234 |
+| [x] | Aeródromos | 16 |
+| [x] | Agências Reguladoras | 58 |
+| [x] | APAC | 2 |
 | [ ] | Audiência Pública | 143 |
-| [ ] | Autorização Eletrônica de Viagem (AEV) | 2 |
-| [ ] | Aviação agrícola | 3 |
-| [ ] | Aviação Elétrica (eVTOLs) | 6 |
-| [ ] | Aviação ilegal | 3 |
+| [x] | Autorização Eletrônica de Viagem (AEV) | 2 |
+| [x] | Aviação agrícola | 3 |
+| [x] | Aviação Elétrica (eVTOLs) | 6 |
+| [x] | Aviação ilegal | 3 |
 | [ ] | Aviação Regional | 60 |
 | [ ] | AVSEC | 8 |
 | [ ] | Aéreas | 1 |
@@ -70,7 +70,6 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [ ] | LAI | 4 |
 | [ ] | Lei Ingride Guimarães | 3 |
 | [ ] | Low Cost | 1 |
-| [ ] | Manutenção de Aeroclubes | 1 |
 | [ ] | Marcação de assento | 10 |
 | [ ] | Moçao de Aplausos/Louvor | 3 |
 | [ ] | Moçao de Repúdio | 5 |

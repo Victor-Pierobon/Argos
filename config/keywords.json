@@ -109,5 +109,178 @@
       "liberdades do ar",
       "reciprocidade aérea"
     ]
+  },
+  "Administração Pública": {
+    "status": "concluido",
+    "keywords": [
+      "administração pública",
+      "servidor público",
+      "gestão pública",
+      "eficiência administrativa",
+      "aviação pública",
+      "publicidade dos atos da ANAC",
+      "transparência da ANAC"
+    ]
+  },
+  "Aeroclubes": {
+    "status": "concluido",
+    "keywords": [
+      "aeroclube",
+      "clube aeronáutico",
+      "manutenção aeroclube",
+      "aviação civil não comercial",
+      "FNAC aeroclube"
+    ]
+  },
+  "Aeroporto": {
+    "status": "concluido",
+    "keywords": [
+      "aeroporto",
+      "terminal aeroportuário",
+      "infraestrutura aeroportuária",
+      "ampliação aeroporto",
+      "reforma aeroporto",
+      "construção aeroporto",
+      "homologação aeroporto",
+      "aeroporto regional",
+      "INFRAERO",
+      "aeródromo público",
+      "pista de pouso",
+      "terminal de passageiros",
+      "capacidade aeroportuária"
+    ]
+  },
+  "Aeródromos": {
+    "status": "concluido",
+    "keywords": [
+      "aeródromo",
+      "aeródromo privado",
+      "aeródromo público",
+      "registro aeródromo",
+      "homologação aeródromo",
+      "pista de pouso particular",
+      "heliporto",
+      "heliponto"
+    ]
+  },
+  "Agências Reguladoras": {
+    "status": "concluido",
+    "keywords": [
+      "agência reguladora",
+      "agências reguladoras",
+      "autonomia regulatória",
+      "mandato de diretor",
+      "quarentena regulatória",
+      "nomeação de diretor de agência",
+      "sabatina",
+      "controle social agência reguladora",
+      "independência regulatória",
+      "ANATEL",
+      "ANEEL",
+      "ANP",
+      "regulação",
+      "cargo de regulação",
+      "carreira de regulação federal"
+    ]
+  },
+  "APAC": {
+    "status": "concluido",
+    "keywords": [
+      "agente de proteção da aviação civil",
+      "APAC",
+      "segurança aeroportuária",
+      "proteção da aviação",
+      "profissão de agente de proteção da aviação civil"
+    ]
+  },
+  "Autorização Eletrônica de Viagem (AEV)": {
+    "status": "concluido",
+    "keywords": [
+      "autorização eletrônica de viagem",
+      "AEV",
+      "visto eletrônico",
+      "viagem sem visto"
+    ]
+  },
+  "Aviação agrícola": {
+    "status": "concluido",
+    "keywords": [
+      "aviação agrícola",
+      "aeronave agrícola",
+      "pulverização aérea",
+      "aplicação aérea agrotóxico",
+      "avião agrícola",
+      "RBAC 137",
+      "certificação aviação agrícola",
+      "piloto agrícola"
+    ]
+  },
+  "Aviação Elétrica (eVTOLs)": {
+    "status": "concluido",
+    "keywords": [
+      "eVTOL",
+      "eVTOLs",
+      "aeronave elétrica",
+      "aeronaves elétricas",
+      "veículo aéreo elétrico",
+      "veículos aéreos elétricos",
+      "Urban Air Mobility",
+      "carro voador",
+      "carros voadores",
+      "táxi aéreo elétrico",
+      "táxis aéreos elétricos",
+      "aeronave elétrica de decolagem e pouso vertical",
+      "aeronaves elétricas de decolagem e pouso vertical",
+      "mobilidade aérea urbana",
+      "mobilidade aérea avançada",
+      "Advanced Air Mobility",
+      "certificação de eVTOL",
+      "certificação de eVTOLs",
+      "regulamentação de aeronave elétrica",
+      "regulamentação de aeronaves elétricas"
+    ]
+  },
+  "Aviação ilegal": {
+    "status": "concluido",
+    "keywords": [
+      "aviação ilegal",
+      "aeronave clandestina",
+      "aeronaves clandestinas",
+      "voo clandestino",
+      "voos clandestinos",
+      "voo ilegal",
+      "voos ilegais",
+      "táxi aéreo irregular",
+      "táxis aéreos irregulares",
+      "táxi aéreo clandestino",
+      "táxis aéreos clandestinos",
+      "aeronave sem certificação",
+      "aeronaves sem certificação",
+      "operação aérea irregular",
+      "operações aéreas irregulares",
+      "empresa aérea irregular",
+      "empresas aéreas irregulares",
+      "aeropirataria",
+      "aviação clandestina",
+      "pista clandestina",
+      "pistas clandestinas",
+      "pista de pouso clandestina",
+      "pistas de pouso clandestinas",
+      "aeródromo clandestino",
+      "aeródromos clandestinos",
+      "transporte aéreo clandestino",
+      "transportes aéreos clandestinos",
+      "manutenção aeronáutica clandestina",
+      "manutenções aeronáuticas clandestinas",
+      "táxi-aéreo clandestino",
+      "táxis-aéreos clandestinos",
+      "táxi-aéreo irregular",
+      "táxis-aéreos irregulares",
+      "serviço clandestino",
+      "serviços clandestinos",
+      "atuando irregularmente",
+      "atua irregularmente",
+      "operando irregularmente"
+    ]
   }
 }
