@@ -282,5 +282,60 @@
       "atua irregularmente",
       "operando irregularmente"
     ]
+  },
+  "Aviação Regional": {
+    "status": "concluido",
+    "keywords": [
+      "aviação regional",
+      "voo regional",
+      "voos regionais",
+      "aeroporto regional",
+      "aeroportos regionais",
+      "RETAR",
+      "Regime Específico de Tributação da Aviação Regional",
+      "subsídio à aviação regional",
+      "subsídios à aviação regional",
+      "fomento à aviação regional",
+      "rota regional",
+      "rotas regionais",
+      "conectividade aérea regional",
+      "conectividade aérea",
+      "malha aérea",
+      "transporte aéreo regional",
+      "transportes aéreos regionais",
+      "Programa de Desenvolvimento da Aviação Regional",
+      "PDAR",
+      "Programa de Aviação Regional",
+      "Programa de Incentivo ao Desenvolvimento do Modal Aéreo e Turismo Regional",
+      "aviação na Amazônia",
+      "aviação amazônica"
+    ]
+  },
+  "AVSEC": {
+    "status": "em_andamento",
+    "keywords": [
+      "segurança da aviação civil",
+      "AVSEC",
+      "PNAVSEC",
+      "Programa Nacional de Segurança da Aviação Civil",
+      "interferência ilícita",
+      "interferências ilícitas",
+      "atos de interferência ilícita",
+      "proteção contra atos de interferência ilícita",
+      "inspeção de segurança da aviação civil",
+      "inspeção de segurança",
+      "inspeções de segurança",
+      "detector de metais",
+      "detectores de metais",
+      "raio-x",
+      "raio X",
+      "revista pessoal",
+      "artigo proibido",
+      "artigos proibidos",
+      "Resolução nº 515",
+      "Resolução ANAC 515",
+      "segurança aeroportuária",
+      "segurança do aeroporto"
+    ]
   }
 }

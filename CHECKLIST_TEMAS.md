@@ -22,7 +22,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | Aviação agrícola | 3 |
 | [x] | Aviação Elétrica (eVTOLs) | 6 |
 | [x] | Aviação ilegal | 3 |
-| [ ] | Aviação Regional | 60 |
+| [x] | Aviação Regional | 60 |
 | [ ] | AVSEC | 8 |
 | [ ] | Aéreas | 1 |
 | [ ] | Bagagem | 68 |
