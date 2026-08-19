@@ -1,12 +1,13 @@
 """Cruza proposições novas contra a base atual via 'Chave Proposição', para marcar duplicidade.
 
-Só CD|/SF| são comparáveis -- as demais (MPOR|, PUB|, CN|, ...) são casas de
-fluxo interno/SEI sem equivalente 1:1 nas APIs legislativas.
+CD|/SF|/CN| são comparáveis -- as demais (MPOR|, PUB|, ...) são casas de
+fluxo interno/SEI sem equivalente 1:1 nas APIs legislativas. CN| (Congresso
+Nacional) cobre vetos presidenciais, deliberados em sessão conjunta.
 """
 
 import openpyxl
 
-_CASAS_VALIDAS = ("CD|", "SF|")
+_CASAS_VALIDAS = ("CD|", "SF|", "CN|")
 
 
 def carregar_chaves_existentes(xlsx_path: str) -> set[str]:

@@ -312,7 +312,7 @@
     ]
   },
   "AVSEC": {
-    "status": "em_andamento",
+    "status": "concluido",
     "keywords": [
       "segurança da aviação civil",
       "AVSEC",
@@ -336,6 +336,94 @@
       "Resolução ANAC 515",
       "segurança aeroportuária",
       "segurança do aeroporto"
+    ]
+  },
+  "Bagagem": {
+    "status": "concluido",
+    "keywords": [
+      "franquia de bagagem",
+      "franquia de bagagens",
+      "franquia mínima",
+      "franquia mínima de bagagem",
+      "bagagem de mão",
+      "bagagens de mão",
+      "despacho de bagagem",
+      "despacho de bagagens",
+      "cobrança de bagagem",
+      "cobrança de bagagens",
+      "bagagem gratuita",
+      "bagagens gratuitas",
+      "transporte gratuito de bagagem",
+      "excesso de bagagem",
+      "excesso de peso de bagagem",
+      "Resolução nº 400",
+      "peso de bagagem",
+      "peso da bagagem",
+      "rastreamento de bagagem",
+      "rastreamento de bagagens",
+      "extravio de bagagem",
+      "extravio de bagagens",
+      "dano à bagagem",
+      "danos à bagagem",
+      "avaria de bagagem",
+      "segurança da bagagem",
+      "segurança das bagagens",
+      "etiqueta de bagagem",
+      "etiquetas de bagagem",
+      "etiqueta inviolável",
+      "etiquetas invioláveis",
+      "bagagem de até 23 kg",
+      "bagagens de até 23 kg",
+      "golpe da mala",
+      "tarifa Basic",
+      "padronização de bagagem de mão",
+      "item pessoal"
+    ]
+  },
+  "Balonismo": {
+    "status": "concluido",
+    "keywords": [
+      "balonismo",
+      "balonismo turístico",
+      "balão de ar quente",
+      "balões de ar quente",
+      "balão aerostático",
+      "balões aerostáticos",
+      "aeróstato",
+      "aeróstatos",
+      "voo de balão",
+      "voos de balão",
+      "voos recreativos",
+      "regulamentação do balonismo",
+      "regulamentação da atividade de balonismo",
+      "balão tripulado",
+      "balões tripulados",
+      "balão livre tripulado",
+      "balões livres tripulados",
+      "passeio de balão",
+      "passeios de balão",
+      "transporte aéreo turístico com balões"
+    ]
+  },
+  "Cabotagem": {
+    "status": "concluido",
+    "keywords": [
+      "cabotagem aérea",
+      "operação de cabotagem",
+      "operações de cabotagem",
+      "voo de cabotagem",
+      "voos de cabotagem",
+      "transporte aéreo doméstico",
+      "transporte aéreo doméstico por empresas estrangeiras",
+      "empresa aérea estrangeira",
+      "empresas aéreas estrangeiras",
+      "empresa de cabotagem",
+      "empresas de cabotagem",
+      "regulamentação da cabotagem",
+      "regulamentação de cabotagem",
+      "cabotagem aérea na Amazônia Legal",
+      "cabotagem na Amazônia Legal",
+      "abertura do espaço aéreo"
     ]
   }
 }

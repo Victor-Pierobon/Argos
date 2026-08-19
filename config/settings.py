@@ -38,6 +38,15 @@ TIPOS_SENADO_POR_ANO = {ano: _siglas_senado_do_ano(ano) for ano in ANOS_COMPLETO
 # --- Prefixos de casa usados em "Chave Proposição" (CASA|TIPO NUM/ANO) ---
 CASA_CAMARA = "CD"
 CASA_SENADO = "SF"
+CASA_CONGRESSO = "CN"
+
+# --- Vetos presidenciais ---
+# Vetos (totais/parciais) a projetos de lei são deliberados em sessão conjunta do
+# Congresso Nacional, não em Câmara ou Senado isoladamente -- a API do Senado só os
+# devolve com casa="CN" (confirmado ao vivo, sigla="VET"; casa="SF" devolve vazio).
+# Sem campo "objetivo" (mesma ausência do REQ) -- não há risco de duplicidade
+# Câmara/Senado a filtrar, um veto só existe uma vez, na sessão conjunta.
+TIPOS_CONGRESSO_POR_ANO = {ano: ["VET"] for ano in ANOS_COMPLETO}
 
 # --- Throttle / retry ---
 THROTTLE_CAMARA = 0.3  # segundos entre chamadas paginadas

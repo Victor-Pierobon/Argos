@@ -19,8 +19,10 @@ pip install -r requirements.txt
 
 Antes de rodar qualquer tema, é preciso povoar o cache local com todas as
 proposições em escopo (Câmara: PL, PLP, PEC, MPV, PDL, PDC, PLV, RIC, MSC; Senado: mesmo
-conjunto + REQ, objetivo="Iniciadora"; anos 2015–2026 — configurável em
-`config/settings.py`).
+conjunto, objetivo="Iniciadora", + REQ (sempre, sem exigir objetivo — a API do Senado
+nunca preenche esse campo pra Requerimento); mais vetos presidenciais (sigla VET),
+deliberados em sessão conjunta do Congresso Nacional (casa="CN", não "SF"); anos
+2015–2026 — configurável em `config/settings.py`).
 
 ```bash
 python3 preaquecer_textos.py

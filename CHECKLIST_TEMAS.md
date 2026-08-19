@@ -23,11 +23,11 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | Aviação Elétrica (eVTOLs) | 6 |
 | [x] | Aviação ilegal | 3 |
 | [x] | Aviação Regional | 60 |
-| [ ] | AVSEC | 8 |
+| [x] | AVSEC | 8 |
 | [ ] | Aéreas | 1 |
-| [ ] | Bagagem | 68 |
-| [ ] | Balonismo | 14 |
-| [ ] | Cabotagem | 18 |
+| [x] | Bagagem | 68 |
+| [x] | Balonismo | 14 |
+| [x] | Cabotagem | 18 |
 | [ ] | Cancelamento de voo | 9 |
 | [ ] | Carreira da Regulação | 2 |
 | [ ] | cobrança de tarifas de armazenagem, remoção e capatazia sobre cargas importadas e exportadas | 2 |
