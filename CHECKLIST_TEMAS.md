@@ -30,7 +30,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | Cabotagem | 18 |
 | [x] | Cancelamento de voo | 9 |
 | [x] | Carreira da Regulação | 2 |
-| [ ] | cobrança de tarifas de armazenagem, remoção e capatazia sobre cargas importadas e exportadas | 2 |
+| [x] | cobrança de tarifas de armazenagem, remoção e capatazia sobre cargas importadas e exportadas (pulado -- gap estrutural, 2/2 são OFC/REQ fora de escopo, ver HANDOFF §5) | 2 |
 | [ ] | Codeshare | 1 |
 | [ ] | Combate a Pedofilia | 2 |
 | [ ] | Concessões | 41 |
