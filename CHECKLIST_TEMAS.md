@@ -11,20 +11,20 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | Acidentes Aéreos | 17 |
 | [x] | Acordo Aéreo (inclui ex-"Acordo sobre Serviços Aéreos", temas mesclados em 2026-08-12 -- mesmo vocabulário real) | 16 |
 | [x] | Acordo Comercial | 2 |
-| [x] | Administração Pública | 11 |
+| [x] | Administração Pública | 11 |<===
 | [x] | Aeroclubes (inclui "Manutenção de Aeroclubes", temas mesclados em 2026-08-14 -- mesmo vocabulário real) | 6 |
 | [x] | Aeroporto | 234 |
 | [x] | Aeródromos | 16 |
 | [x] | Agências Reguladoras | 58 |
 | [x] | APAC | 2 |
-| [ ] | Audiência Pública | 143 |
+| [x] | Audiência Pública (pulado -- gap estrutural, 143/143 são REQ/RQS/OFC fora de escopo, ver HANDOFF §5) | 143 |
 | [x] | Autorização Eletrônica de Viagem (AEV) | 2 |
 | [x] | Aviação agrícola | 3 |
 | [x] | Aviação Elétrica (eVTOLs) | 6 |
 | [x] | Aviação ilegal | 3 |
 | [x] | Aviação Regional | 60 |
 | [x] | AVSEC | 8 |
-| [ ] | Aéreas | 1 |
+| [x] | Aéreas (pulado -- gap estrutural, única proposição é RQS, fora de escopo, ver HANDOFF §5) | 1 |
 | [x] | Bagagem | 68 |
 | [x] | Balonismo | 14 |
 | [x] | Cabotagem | 18 |
@@ -55,7 +55,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [ ] | Fingers | 3 |
 | [ ] | Fiscalização | 20 |
 | [ ] | FNAC | 18 |
-| [ ] | Fora de competência | 2 |
+| [x] | Fora de competência (pulado -- não é tópico buscável por keyword, é marcação curatorial residual "avaliado e fora da competência da ANAC", sem vocabulário comum entre os 2 casos) | 2 |
 | [ ] | FUNGETUR | 1 |
 | [ ] | Gratuidade | 24 |
 | [ ] | Homenagens | 12 |
@@ -71,9 +71,9 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [ ] | Lei Ingride Guimarães | 3 |
 | [ ] | Low Cost | 1 |
 | [ ] | Marcação de assento | 10 |
-| [ ] | Moçao de Aplausos/Louvor | 3 |
-| [ ] | Moçao de Repúdio | 5 |
-| [ ] | Moção de Apelo | 6 |
+| [x] | Moçao de Aplausos/Louvor (pulado -- gap estrutural, 3/3 OFC fora de escopo, ver HANDOFF §5) | 3 |
+| [x] | Moçao de Repúdio (pulado -- gap estrutural, 5/5 OFC fora de escopo, ver HANDOFF §5) | 5 |
+| [x] | Moção de Apelo (pulado -- gap estrutural, 6/6 OFC fora de escopo, ver HANDOFF §5) | 6 |
 | [ ] | Operação Rastreio | 1 |
 | [ ] | Organização de grandes eventos | 3 |
 | [ ] | Orçamento | 27 |
@@ -85,7 +85,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [ ] | PERSE | 3 |
 | [ ] | Pessoas desaparecidas | 1 |
 | [ ] | Plano de trabalho do MPOR | 4 |
-| [ ] | Plano Diretor | 3 |
+| [x] | Plano Diretor (pulado -- gap estrutural, 3/3 OFC fora de escopo, ver HANDOFF §5) | 3 |
 | [ ] | Pouso da aeronave estrangeira | 43 |
 | [ ] | Pouso e decolagem na Amazônia Legal | 4 |
 | [ ] | PPA 2024/2027 | 1 |

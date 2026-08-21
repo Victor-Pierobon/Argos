@@ -425,5 +425,1569 @@
       "cabotagem na Amazônia Legal",
       "abertura do espaço aéreo"
     ]
+  },
+  "Cancelamento de voo": {
+    "status": "em_andamento",
+    "keywords": [
+      "cancelamento de voo",
+      "cancelamentos de voo",
+      "voo cancelado",
+      "voo-cancelado",
+      "reembolso",
+      "reembolsos",
+      "compensação",
+      "compensações",
+      "assistência material",
+      "assistência-material",
+      "Resolução 400",
+      "cancelamento do voo",
+      "cancelamentos do voo",
+      "cancelamento dos voos",
+      "alteração da passagem aérea",
+      "alteração de passagem aérea"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Carreira da Regulação": {
+    "status": "em_andamento",
+    "keywords": [
+      "carreira de regulação",
+      "carreiras de regulação",
+      "EPPGG",
+      "analista de regulação",
+      "analistas de regulação",
+      "concurso",
+      "concursos",
+      "servidor",
+      "servidores",
+      "ANAC",
+      "agência reguladora",
+      "agência-reguladora"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "cobrança de tarifas de armazenagem, remoção e capatazia sobre cargas importadas e exportadas": {
+    "status": "em_andamento",
+    "keywords": [
+      "tarifa de armazenagem",
+      "tarifas de armazenagem",
+      "capatazia",
+      "capatazias",
+      "remoção de carga",
+      "remoções de carga",
+      "taxa de armazenagem",
+      "taxas de armazenagem",
+      "terminal de carga",
+      "terminais de carga",
+      "importação",
+      "importações"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Codeshare": {
+    "status": "em_andamento",
+    "keywords": [
+      "codeshare",
+      "codeshares",
+      "código compartilhado",
+      "códigos compartilhados",
+      "código-compartilhado",
+      "voo compartilhado",
+      "voos compartilhados",
+      "voo-compartilhado",
+      "interline",
+      "interlines",
+      "acordo de interlinhas",
+      "acordos de interlinhas"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Combate a Pedofilia": {
+    "status": "em_andamento",
+    "keywords": [
+      "pedofilia",
+      "pedofilias",
+      "abuso sexual",
+      "abuso-sexual",
+      "tráfico de menores",
+      "tráficos de menores",
+      "exploração sexual",
+      "exploração-sexual",
+      "proteção de criança",
+      "proteções de criança"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Concessões": {
+    "status": "em_andamento",
+    "keywords": [
+      "concessão de aeroporto",
+      "concessões de aeroporto",
+      "concessão aeroportuária",
+      "concessões aeroportuárias",
+      "concessão-aeroportuária",
+      "licitação",
+      "licitações",
+      "privatização",
+      "privatizações",
+      "relicitação",
+      "relicitações",
+      "outorga",
+      "outorgas",
+      "PPP",
+      "contrato de concessão",
+      "contratos de concessão",
+      "leilão de aeroporto",
+      "leilões de aeroporto",
+      "Viracopos",
+      "Galeão",
+      "Congonhas"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Contratação de seguro viagem INTERNACIONAL": {
+    "status": "em_andamento",
+    "keywords": [
+      "seguro viagem",
+      "seguro-viagem",
+      "seguro viagem internacional",
+      "seguro de passageiro",
+      "seguros de passageiro"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "CPI": {
+    "status": "em_andamento",
+    "keywords": [
+      "CPI",
+      "comissão parlamentar de inquérito"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "CPMI-INSS": {
+    "status": "em_andamento",
+    "keywords": [
+      "INSS",
+      "comissão mista",
+      "comissão-mista",
+      "CPMI",
+      "fraude",
+      "fraudes",
+      "previdência",
+      "previdências"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Criação de empresa pública": {
+    "status": "em_andamento",
+    "keywords": [
+      "empresa pública",
+      "empresas públicas",
+      "empresa-pública",
+      "empresa estatal",
+      "empresas estatais",
+      "empresa-estatal",
+      "companhia estatal",
+      "companhias estatais",
+      "companhia-estatal"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Criação de Programa Especial para regularização de dívidas fiscais": {
+    "status": "em_andamento",
+    "keywords": [
+      "PERT",
+      "parcelamento",
+      "parcelamentos",
+      "regularização fiscal",
+      "regularizações fiscais",
+      "regularização-fiscal",
+      "refinanciamento",
+      "refinanciamentos",
+      "débito fiscal",
+      "débitos fiscais",
+      "débito-fiscal"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Criação de subcomissão": {
+    "status": "em_andamento",
+    "keywords": [
+      "subcomissão",
+      "subcomissões",
+      "comissão especial",
+      "comissões especiais",
+      "comissão-especial"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Crise humanitária dos Yanomami": {
+    "status": "em_andamento",
+    "keywords": [
+      "Yanomami",
+      "terra indígena",
+      "terra-indígena",
+      "aeromédico",
+      "aeromédicos",
+      "voo humanitário",
+      "voo-humanitário"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Desembarque de cargas especiais": {
+    "status": "em_andamento",
+    "keywords": [
+      "carga especial",
+      "cargas especiais",
+      "carga-especial",
+      "carga perigosa",
+      "cargas perigosas",
+      "carga-perigosa",
+      "mercadoria perigosa",
+      "mercadorias perigosas",
+      "mercadoria-perigosa",
+      "bateria de lítio",
+      "baterias de lítio",
+      "transporte de carga",
+      "transportes de carga"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Direitos do Consumidor": {
+    "status": "em_andamento",
+    "keywords": [
+      "direito do consumidor",
+      "direitos do consumidor",
+      "CDC",
+      "PROCON",
+      "indenização",
+      "indenizações",
+      "reclamação",
+      "reclamações",
+      "Resolução 400"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Direitos do Passageiro": {
+    "status": "em_andamento",
+    "keywords": [
+      "direitos do passageiro",
+      "Resolução 400",
+      "assistência material",
+      "assistência-material",
+      "atraso de voo",
+      "atrasos de voo",
+      "overbooking",
+      "overbookings",
+      "reacomodação",
+      "reacomodações",
+      "indenização",
+      "indenizações"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Drones": {
+    "status": "em_andamento",
+    "keywords": [
+      "drone",
+      "drones",
+      "VANT",
+      "ARP",
+      "RPAS",
+      "aeronave remotamente pilotada",
+      "aeromodelo",
+      "aeromodelos",
+      "registro de drone",
+      "registros de drone",
+      "operação de drone",
+      "operações de drone",
+      "e-conspicuidade",
+      "e-conspicuidades",
+      "UTM",
+      "tráfego de drone",
+      "tráfegos de drone",
+      "contra-drone",
+      "contra-drones"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Efeito Estufa": {
+    "status": "em_andamento",
+    "keywords": [
+      "emissão de carbono",
+      "emissões de carbono",
+      "descarbonização",
+      "descarbonizações",
+      "compensação de carbono",
+      "compensações de carbono",
+      "CORSIA",
+      "emissão de CO2",
+      "pegada de carbono",
+      "pegadas de carbono"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Embarque Armado": {
+    "status": "em_andamento",
+    "keywords": [
+      "embarque armado",
+      "embarques armados",
+      "embarque-armado",
+      "policial armado",
+      "policiais armados",
+      "policial-armado",
+      "arma de fogo a bordo",
+      "armas de fogo a bordo",
+      "sky marshal",
+      "sky-marshal",
+      "porte de arma",
+      "portes de arma"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Embraer": {
+    "status": "em_andamento",
+    "keywords": [
+      "Embraer",
+      "indústria aeronáutica",
+      "indústria-aeronáutica",
+      "fabricante de aeronave",
+      "fabricantes de aeronave",
+      "E-jets"
+    ]
+  },
+  "Embratur": {
+    "status": "em_andamento",
+    "keywords": [
+      "Embratur",
+      "turismo",
+      "turismos"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Empresas aéreas": {
+    "status": "em_andamento",
+    "keywords": [
+      "companhia aérea",
+      "companhias aéreas",
+      "companhia-aérea",
+      "empresa de aviação",
+      "empresas de aviação",
+      "transportadora aérea",
+      "transportadoras aéreas",
+      "transportadora-aérea",
+      "LATAM",
+      "GOL",
+      "Azul",
+      "VOEPASS",
+      "falência",
+      "falências",
+      "intervenção",
+      "intervenções"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Enchentes no RS": {
+    "status": "em_andamento",
+    "keywords": [
+      "enchentes",
+      "Rio Grande do Sul",
+      "desastre natural",
+      "desastre-natural",
+      "calamidade pública",
+      "calamidades públicas",
+      "calamidade-pública",
+      "alagamento",
+      "alagamentos"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Fadiga": {
+    "status": "em_andamento",
+    "keywords": [
+      "fadiga",
+      "fadigas",
+      "jornada de trabalho",
+      "jornadas de trabalho",
+      "hora de voo",
+      "horas de voo",
+      "descanso",
+      "descansos",
+      "RBAC 117",
+      "tempo de voo",
+      "tempos de voo"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Fingers": {
+    "status": "em_andamento",
+    "keywords": [
+      "finger",
+      "fingeres",
+      "ponte de embarque",
+      "pontes de embarque",
+      "manga de embarque",
+      "mangas de embarque"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Fiscalização": {
+    "status": "em_andamento",
+    "keywords": [
+      "fiscalização",
+      "fiscalizações",
+      "auditoria",
+      "auditorias",
+      "inspeção",
+      "inspeções",
+      "certificação",
+      "certificações",
+      "auto de infração",
+      "autos de infração",
+      "multa",
+      "multas",
+      "poder de polícia",
+      "poderes de polícia",
+      "ANAC"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "FNAC": {
+    "status": "em_andamento",
+    "keywords": [
+      "FNAC",
+      "Fundo Nacional da Aviação Civil",
+      "fundo aeronáutico",
+      "fundo-aeronáutico"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "FUNGETUR": {
+    "status": "em_andamento",
+    "keywords": [
+      "FUNGETUR",
+      "fundo de turismo",
+      "fundos de turismo",
+      "turismo",
+      "turismos"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Gratuidade": {
+    "status": "em_andamento",
+    "keywords": [
+      "gratuidade",
+      "gratuidades",
+      "passagem gratuita",
+      "passagens gratuitas",
+      "passagem-gratuita",
+      "isenção de tarifa",
+      "isenções de tarifa",
+      "passe livre",
+      "passe-livre",
+      "passagem grátis",
+      "passagem-grátis",
+      "tarifa zero",
+      "tarifa-zero",
+      "passagem aérea",
+      "passagens aéreas",
+      "passagem-aérea"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Homenagens": {
+    "status": "em_andamento",
+    "keywords": [
+      "moção de aplauso",
+      "moções de aplauso",
+      "moção de louvor",
+      "moções de louvor",
+      "homenagem",
+      "homenagens",
+      "voto de aplauso",
+      "votos de aplauso",
+      "solenidade",
+      "solenidades",
+      "ANAC"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Indicação de Diretor": {
+    "status": "em_andamento",
+    "keywords": [
+      "indicação de diretor",
+      "indicações de diretor",
+      "nomeação",
+      "nomeações",
+      "sabatina",
+      "sabatinas",
+      "diretoria",
+      "diretorias",
+      "presidente",
+      "presidentes",
+      "ANAC",
+      "agência reguladora",
+      "agência-reguladora"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "INFRAERO": {
+    "status": "em_andamento",
+    "keywords": [
+      "INFRAERO",
+      "Empresa Brasileira de Infraestrutura Aeroportuária"
+    ]
+  },
+  "Infraestrutura": {
+    "status": "em_andamento",
+    "keywords": [
+      "infraestrutura aeroportuária",
+      "infraestruturas aeroportuárias",
+      "infraestrutura-aeroportuária",
+      "infraestrutura aeronáutica",
+      "infraestrutura-aeronáutica",
+      "investimento",
+      "investimentos",
+      "obra",
+      "obras",
+      "ampliação de terminal",
+      "ampliações de terminal"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Instalações Aeroportuárias": {
+    "status": "em_andamento",
+    "keywords": [
+      "instalação aeroportuária",
+      "instalações aeroportuárias",
+      "instalação-aeroportuária",
+      "terminal de passageiros",
+      "terminais de passageiros",
+      "saguão",
+      "saguões",
+      "área restrita",
+      "área-restrita",
+      "pátio de aeronaves",
+      "pátios de aeronaves",
+      "torre de controle",
+      "torres de controle",
+      "sala VIP",
+      "sala-VIP"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Instituição de Protocolo Nacional de Controle de Aeronaves de Alto Risco Estratégico (PNCAARE)": {
+    "status": "em_andamento",
+    "keywords": [
+      "PNCAARE",
+      "alto risco estratégico",
+      "aeronave suspeita",
+      "aeronave-suspeita",
+      "interceptação",
+      "interceptações",
+      "risco à segurança nacional"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "IPVA de aeronaves": {
+    "status": "em_andamento",
+    "keywords": [
+      "IPVA",
+      "imposto sobre aeronave",
+      "tributação de aeronave",
+      "tributações de aeronave",
+      "propriedade de aeronave",
+      "propriedades de aeronave"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Isenção das taxas de pouso, taxa de permanência e taxa de pátio,": {
+    "status": "em_andamento",
+    "keywords": [
+      "taxa de pouso",
+      "taxas de pouso",
+      "taxa de permanência",
+      "taxas de permanência",
+      "taxa de pátio",
+      "taxas de pátio",
+      "tarifa aeroportuária",
+      "tarifas aeroportuárias",
+      "tarifa-aeroportuária",
+      "isenção de tarifa",
+      "isenções de tarifa"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Isenções e incentivos fiscais  - CIAS AÉREAS": {
+    "status": "em_andamento",
+    "keywords": [
+      "isenção fiscal",
+      "isenções fiscais",
+      "isenção-fiscal",
+      "incentivo fiscal",
+      "incentivos fiscais",
+      "incentivo-fiscal",
+      "desoneração",
+      "desonerações",
+      "benefício fiscal",
+      "benefícios fiscais",
+      "benefício-fiscal",
+      "PERSE",
+      "ICMS",
+      "PIS",
+      "COFINS",
+      "querosene",
+      "querosenes"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "LAI": {
+    "status": "em_andamento",
+    "keywords": [
+      "Lei de Acesso à Informação",
+      "Leis de Acesso à Informação",
+      "LAI",
+      "transparência",
+      "transparências",
+      "dados abertos",
+      "dados-abertos",
+      "ANAC"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Lei Ingride Guimarães": {
+    "status": "em_andamento",
+    "keywords": [
+      "Ingride Guimarães",
+      "proteção da mulher",
+      "proteções da mulher",
+      "violência",
+      "violências",
+      "assédio",
+      "assédios"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Low Cost": {
+    "status": "em_andamento",
+    "keywords": [
+      "low cost",
+      "low-cost",
+      "baixo custo",
+      "baixo-custo",
+      "tarifa básica",
+      "tarifas básicas",
+      "tarifa-básica",
+      "tarifa basic",
+      "tarifa-basic",
+      "ultra low cost"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Marcação de assento": {
+    "status": "em_andamento",
+    "keywords": [
+      "marcação de assento",
+      "marcações de assento",
+      "seleção de assento",
+      "seleções de assento",
+      "cobrança de assento",
+      "cobranças de assento",
+      "assento preferencial",
+      "assentos preferenciais",
+      "assento-preferencial",
+      "escolha de assento",
+      "escolhas de assento",
+      "assento família",
+      "assento-família",
+      "venda de assento",
+      "vendas de assento",
+      "assento de emergência",
+      "assentos de emergência",
+      "criança ao lado",
+      "assento infantil",
+      "assentos infantis",
+      "assento-infantil"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Operação Rastreio": {
+    "status": "em_andamento",
+    "keywords": [
+      "operação rastreio",
+      "operação-rastreio",
+      "rastreamento de aeronave",
+      "rastreamentos de aeronave",
+      "operação policial",
+      "operação-policial",
+      "tráfico",
+      "tráficos"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Organização de grandes eventos": {
+    "status": "em_andamento",
+    "keywords": [
+      "grandes eventos",
+      "grandes-eventos",
+      "Copa do Mundo",
+      "Copas do Mundo",
+      "Olimpíadas",
+      "COP30",
+      "evento internacional",
+      "eventos internacionais",
+      "evento-internacional"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Orçamento": {
+    "status": "em_andamento",
+    "keywords": [
+      "orçamento",
+      "orçamentos",
+      "LOA",
+      "PPA",
+      "dotação orçamentária",
+      "dotação-orçamentária",
+      "contingenciamento",
+      "contingenciamentos",
+      "corte de orçamento",
+      "cortes de orçamento",
+      "ANAC"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Paraquedismo": {
+    "status": "em_andamento",
+    "keywords": [
+      "paraquedismo",
+      "paraquedismos",
+      "salto de paraquedas",
+      "saltos de paraquedas",
+      "paraquedas",
+      "escola de paraquedismo",
+      "escolas de paraquedismo"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Passageiro indisciplinado": {
+    "status": "em_andamento",
+    "keywords": [
+      "passageiro indisciplinado",
+      "passageiros indisciplinados",
+      "passageiro-indisciplinado",
+      "passageiro perturbador",
+      "passageiro-perturbador",
+      "comportamento inadequado",
+      "comportamento-inadequado",
+      "passageiro agressivo",
+      "passageiro-agressivo",
+      "expulsão",
+      "expulsões",
+      "proibição de embarque",
+      "proibições de embarque"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Passagem Aérea": {
+    "status": "em_andamento",
+    "keywords": [
+      "passagem aérea",
+      "passagens aéreas",
+      "passagem-aérea",
+      "bilhete aéreo",
+      "bilhetes aéreos",
+      "bilhete-aéreo",
+      "tarifa aérea",
+      "tarifas aéreas",
+      "tarifa-aérea",
+      "remarcação",
+      "remarcações",
+      "reembolso",
+      "reembolsos",
+      "no-show",
+      "no-shows",
+      "multa de remarcação",
+      "multas de remarcação",
+      "câmbio de passagem",
+      "câmbios de passagem",
+      "transferência de bilhete",
+      "transferências de bilhete",
+      "alteração de voo",
+      "alterações de voo",
+      "preço de passagem",
+      "preços de passagem"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "PATEN": {
+    "status": "em_andamento",
+    "keywords": [
+      "PATEN",
+      "programa de atenção especial",
+      "programas de atenção especial",
+      "passageiro com necessidade especial"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Perda de bem": {
+    "status": "em_andamento",
+    "keywords": [
+      "perda de bagagem",
+      "perdas de bagagem",
+      "extravio de carga",
+      "extravios de carga",
+      "bem perdido",
+      "bem-perdido",
+      "responsabilidade",
+      "responsabilidades"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "PERSE": {
+    "status": "em_andamento",
+    "keywords": [
+      "PERSE",
+      "programa emergencial",
+      "programas emergenciais",
+      "programa-emergencial",
+      "setor de eventos",
+      "setores de eventos",
+      "benefício fiscal",
+      "benefícios fiscais",
+      "benefício-fiscal",
+      "turismo",
+      "turismos"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Pessoas desaparecidas": {
+    "status": "em_andamento",
+    "keywords": [
+      "pessoa desaparecida",
+      "pessoa-desaparecida",
+      "desaparecimento",
+      "desaparecimentos",
+      "banco de dados de desaparecidos",
+      "bancos de dados de desaparecidos"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Plano de trabalho do MPOR": {
+    "status": "em_andamento",
+    "keywords": [
+      "Ministério de Portos e Aeroportos",
+      "Ministérios de Portos e Aeroportos",
+      "MPOR",
+      "plano de trabalho",
+      "planos de trabalho",
+      "meta",
+      "metas"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Pouso da aeronave estrangeira": {
+    "status": "em_andamento",
+    "keywords": [
+      "aeronave estrangeira",
+      "aeronaves estrangeiras",
+      "aeronave-estrangeira",
+      "aeronave sancionada",
+      "aeronaves sancionadas",
+      "aeronave-sancionada",
+      "pouso irregular",
+      "pousos irregulares",
+      "pouso-irregular",
+      "sobrevoo",
+      "sobrevoos",
+      "aeronave russa",
+      "aeronaves russas",
+      "aeronave-russa"
+    ]
+  },
+  "Pouso e decolagem na Amazônia Legal": {
+    "status": "em_andamento",
+    "keywords": [
+      "Amazônia Legal",
+      "Amazônia-Legal",
+      "Amazônia",
+      "Amazônias",
+      "Região Norte",
+      "Região-Norte",
+      "pista no interior",
+      "conectividade",
+      "conectividades",
+      "pouso",
+      "pousos"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "PPA 2024/2027": {
+    "status": "em_andamento",
+    "keywords": [
+      "PPA",
+      "plano plurianual",
+      "plano-plurianual",
+      "plano plurianual 2024"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Prestação de Serviço Público": {
+    "status": "em_andamento",
+    "keywords": [
+      "serviço público",
+      "serviços públicos",
+      "serviço-público",
+      "serviço essencial",
+      "serviço-essencial",
+      "qualidade do serviço",
+      "qualidades do serviço"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Processos Judiciais": {
+    "status": "em_andamento",
+    "keywords": [
+      "ação judicial",
+      "ações judiciais",
+      "ação-judicial",
+      "processo judicial",
+      "processos judiciais",
+      "processo-judicial",
+      "litígio",
+      "litígios",
+      "decisão judicial",
+      "decisões judiciais",
+      "decisão-judicial",
+      "tutela",
+      "tutelas",
+      "ANAC"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "PROCON": {
+    "status": "em_andamento",
+    "keywords": [
+      "PROCON",
+      "reclamação",
+      "reclamações",
+      "defesa do consumidor",
+      "defesas do consumidor",
+      "denúncia",
+      "denúncias"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Programa de Fidelidade/Milhagem": {
+    "status": "em_andamento",
+    "keywords": [
+      "programa de fidelidade",
+      "programas de fidelidade",
+      "milhagem",
+      "milhagens",
+      "milhas aéreas",
+      "milhas-aéreas",
+      "pontos",
+      "Smiles",
+      "TudoAzul",
+      "Latam Pass",
+      "Latam-Pass",
+      "expiração de milhas",
+      "expirações de milhas"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Programa VOA BRASIL": {
+    "status": "em_andamento",
+    "keywords": [
+      "Voa Brasil",
+      "passagem para baixa renda",
+      "tarifa social",
+      "tarifa-social",
+      "democratização",
+      "democratizações",
+      "BPC",
+      "passagem aérea",
+      "passagens aéreas",
+      "passagem-aérea"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Proibição de celelares para funcionários": {
+    "status": "em_andamento",
+    "keywords": [
+      "celular de funcionário",
+      "celulares de funcionário",
+      "proibição de celular",
+      "proibições de celular",
+      "dispositivo eletrônico",
+      "dispositivos eletrônicos",
+      "dispositivo-eletrônico",
+      "torre de controle",
+      "torres de controle"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Proteção à Mulher": {
+    "status": "em_andamento",
+    "keywords": [
+      "proteção da mulher",
+      "proteções da mulher",
+      "assédio sexual",
+      "assédio-sexual",
+      "violência contra a mulher",
+      "feminicídio",
+      "feminicídios",
+      "assento para mulher"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Quantitativo de pessoal ANAC": {
+    "status": "em_andamento",
+    "keywords": [
+      "quadro de pessoal",
+      "quadros de pessoal",
+      "concurso público",
+      "concursos públicos",
+      "concurso-público",
+      "servidores",
+      "déficit de pessoal",
+      "déficits de pessoal",
+      "força de trabalho",
+      "forças de trabalho"
+    ],
+    "flag": "--exigir-anac"
+  },
+  "Querosene de Aviação (QAV)": {
+    "status": "em_andamento",
+    "keywords": [
+      "querosene de aviação",
+      "querosenes de aviação",
+      "QAV",
+      "combustível de aviação",
+      "combustíveis de aviação",
+      "abastecimento",
+      "abastecimentos",
+      "into-plane",
+      "into-planes",
+      "subsídio ao combustível"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "RBAC 153 e 154": {
+    "status": "em_andamento",
+    "keywords": [
+      "RBAC 153",
+      "RBAC 154",
+      "regulamento de aeródromo",
+      "regulamentos de aeródromo",
+      "norma de aeroporto",
+      "normas de aeroporto"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Reforma Tributária": {
+    "status": "em_andamento",
+    "keywords": [
+      "reforma tributária",
+      "reforma-tributária",
+      "IVA",
+      "CBS",
+      "IBS",
+      "tributação",
+      "tributações",
+      "setor aéreo",
+      "setores aéreos",
+      "setor-aéreo"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Registro de Aeronave": {
+    "status": "em_andamento",
+    "keywords": [
+      "registro de aeronave",
+      "registros de aeronave",
+      "matrícula de aeronave",
+      "matrículas de aeronave",
+      "RAB",
+      "transferência de aeronave",
+      "transferências de aeronave",
+      "certificado de matrícula",
+      "certificados de matrícula"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Regulamentação de profissão": {
+    "status": "em_andamento",
+    "keywords": [
+      "aeronauta",
+      "aeronautas",
+      "piloto",
+      "pilotos",
+      "licença",
+      "licenças",
+      "certificado de habilitação",
+      "certificados de habilitação",
+      "CHT",
+      "mecânico aeronáutico",
+      "mecânico-aeronáutico",
+      "controlador de tráfego",
+      "controladores de tráfego",
+      "instrutor de voo",
+      "instrutores de voo",
+      "habilitação",
+      "habilitações",
+      "regulamentação de profissão",
+      "regulamentações de profissão"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Regulamentação de profissão de Aeronauta; Cabotagem": {
+    "status": "em_andamento",
+    "keywords": [
+      "aeronauta",
+      "aeronautas",
+      "tripulante",
+      "tripulantes",
+      "regulamentação de aeronauta",
+      "regulamentações de aeronauta",
+      "profissão de aeronauta",
+      "profissões de aeronauta"
+    ]
+  },
+  "Regulação": {
+    "status": "em_andamento",
+    "keywords": [
+      "regulação",
+      "regulações",
+      "norma",
+      "normas",
+      "resolução",
+      "resoluções",
+      "marco regulatório",
+      "marco-regulatório",
+      "política regulatória",
+      "política-regulatória",
+      "ANAC"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Resolução 400": {
+    "status": "em_andamento",
+    "keywords": [
+      "Resolução 400",
+      "Resolução ANAC 400",
+      "direitos do passageiro",
+      "norma de passageiro",
+      "normas de passageiro"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "SAF - Combustíveis do Futuro": {
+    "status": "em_andamento",
+    "keywords": [
+      "SAF",
+      "combustível sustentável",
+      "combustíveis sustentáveis",
+      "combustível-sustentável",
+      "sustainable aviation fuel",
+      "biocombustível",
+      "biocombustíveis",
+      "QAV sustentável",
+      "QAVs sustentáveis",
+      "QAV-sustentável",
+      "ProBioQAV",
+      "combustível renovável",
+      "combustível-renovável"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Segurança de Voo": {
+    "status": "em_andamento",
+    "keywords": [
+      "segurança de voo",
+      "seguranças de voo",
+      "segurança aeronáutica",
+      "segurança-aeronáutica",
+      "risco de colisão",
+      "riscos de colisão",
+      "TCAS",
+      "ILS",
+      "alerta de tráfego",
+      "alertas de tráfego"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Segurança do Aeroporto": {
+    "status": "em_andamento",
+    "keywords": [
+      "segurança aeroportuária",
+      "seguranças aeroportuárias",
+      "segurança-aeroportuária",
+      "controle de acesso",
+      "controles de acesso",
+      "perímetro de segurança",
+      "perímetros de segurança",
+      "vigilância",
+      "vigilâncias",
+      "polícia federal",
+      "polícia-federal"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Segurança Operacional": {
+    "status": "em_andamento",
+    "keywords": [
+      "segurança operacional",
+      "seguranças operacionais",
+      "segurança-operacional",
+      "safety management",
+      "safety-management",
+      "SMS",
+      "RBAC 119",
+      "cultura de segurança",
+      "culturas de segurança",
+      "prevenção de acidente",
+      "prevenções de acidente",
+      "fadiga",
+      "fadigas",
+      "meteorologia",
+      "meteorologias",
+      "análise de risco",
+      "análises de risco"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Serviço de Turismo": {
+    "status": "em_andamento",
+    "keywords": [
+      "turismo",
+      "turismos",
+      "pacote turístico",
+      "pacote-turístico",
+      "charter",
+      "charteres",
+      "voo fretado",
+      "voo-fretado",
+      "serviço turístico",
+      "serviço-turístico"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Serviços aéreos": {
+    "status": "em_andamento",
+    "keywords": [
+      "serviços aéreos",
+      "serviços-aéreos",
+      "transporte aéreo regular",
+      "voo regular",
+      "voos regulares",
+      "voo-regular",
+      "HOTRAN",
+      "autorização de serviço aéreo",
+      "autorizações de serviço aéreo",
+      "rota aérea",
+      "rotas aéreas",
+      "rota-aérea",
+      "CONAC"
+    ]
+  },
+  "Sistema de Segurança e Controle do transporte aéreo": {
+    "status": "em_andamento",
+    "keywords": [
+      "controle de tráfego aéreo",
+      "controles de tráfego aéreo",
+      "SISCEAB",
+      "DECEA",
+      "controle do espaço aéreo",
+      "controles do espaço aéreo",
+      "radar aeronáutico",
+      "radar-aeronáutico",
+      "gestão de tráfego aéreo",
+      "gestões de tráfego aéreo"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Slots": {
+    "status": "em_andamento",
+    "keywords": [
+      "slot",
+      "slots",
+      "slot aeroportuário",
+      "slots aeroportuários",
+      "slot-aeroportuário",
+      "distribuição de slot",
+      "distribuições de slot",
+      "coordenação horária",
+      "coordenação-horária",
+      "banco de horas",
+      "bancos de horas",
+      "Congonhas",
+      "Guarulhos"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Sustentabilidade": {
+    "status": "em_andamento",
+    "keywords": [
+      "sustentabilidade",
+      "sustentabilidades",
+      "meio ambiente",
+      "meio-ambiente",
+      "pegada de carbono",
+      "pegadas de carbono",
+      "aviação verde",
+      "aviação-verde",
+      "emissão",
+      "emissões",
+      "ruído",
+      "ruídos"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Sustentabilidade/Tarifas/taxas": {
+    "status": "em_andamento",
+    "keywords": [
+      "taxa ambiental",
+      "taxa-ambiental",
+      "contribuição climática",
+      "contribuição-climática",
+      "tarifa de sustentabilidade",
+      "tarifas de sustentabilidade"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Tarifa Aeroportuária": {
+    "status": "em_andamento",
+    "keywords": [
+      "tarifa aeroportuária",
+      "tarifas aeroportuárias",
+      "tarifa-aeroportuária",
+      "taxa aeroportuária",
+      "taxas aeroportuárias",
+      "taxa-aeroportuária",
+      "tarifa de pouso",
+      "tarifas de pouso",
+      "tarifa de embarque",
+      "tarifas de embarque",
+      "tarifa de uso",
+      "tarifas de uso",
+      "tarifa de armazenagem",
+      "tarifas de armazenagem"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Tarifa Emergencial": {
+    "status": "em_andamento",
+    "keywords": [
+      "tarifa emergencial",
+      "tarifas emergenciais",
+      "tarifa-emergencial",
+      "preço máximo",
+      "preço-máximo",
+      "teto tarifário",
+      "tetos tarifários",
+      "teto-tarifário",
+      "controle de preço",
+      "controles de preço",
+      "passagem",
+      "passagens"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Tarifas/Taxas": {
+    "status": "em_andamento",
+    "keywords": [
+      "tarifa aérea",
+      "tarifas aéreas",
+      "tarifa-aérea",
+      "taxa de aviação",
+      "taxas de aviação",
+      "tarifação",
+      "tarifações",
+      "transparência tarifária",
+      "transparências tarifárias",
+      "transparência-tarifária",
+      "cobrança adicional",
+      "cobrança-adicional",
+      "abuso tarifário",
+      "abusos tarifários",
+      "abuso-tarifário"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "TEA": {
+    "status": "em_andamento",
+    "keywords": [
+      "TEA",
+      "transtorno do espectro autista",
+      "transtornos do espectro autista",
+      "autista",
+      "autistas",
+      "sala multissensorial",
+      "sala-multissensorial",
+      "gratuidade",
+      "gratuidades",
+      "acompanhante",
+      "acompanhantes"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "TFAC": {
+    "status": "em_andamento",
+    "keywords": [
+      "TFAC",
+      "taxa de fiscalização",
+      "taxas de fiscalização",
+      "contribuição",
+      "contribuições",
+      "ANAC"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Transporte de pets": {
+    "status": "em_andamento",
+    "keywords": [
+      "transporte de animal",
+      "transportes de animal",
+      "pet no avião",
+      "animal de estimação",
+      "animais de estimação",
+      "porão",
+      "porões",
+      "cabine",
+      "cabines",
+      "cão-guia",
+      "cão-guias",
+      "suporte emocional",
+      "suporte-emocional",
+      "bem-estar animal",
+      "PNAE",
+      "transporte animal",
+      "transporte-animal"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Tripulação estrangeira  (emergência ou calamidade pública)": {
+    "status": "em_andamento",
+    "keywords": [
+      "tripulação estrangeira",
+      "tripulações estrangeiras",
+      "tripulação-estrangeira",
+      "piloto estrangeiro",
+      "pilotos estrangeiros",
+      "piloto-estrangeiro",
+      "tripulante estrangeiro",
+      "tripulantes estrangeiros",
+      "tripulante-estrangeiro",
+      "calamidade",
+      "calamidades"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Tripulação estrangeira (emergência ou calamidade pública)": {
+    "status": "em_andamento",
+    "keywords": [
+      "tripulação estrangeira",
+      "tripulações estrangeiras",
+      "tripulação-estrangeira",
+      "piloto estrangeiro",
+      "pilotos estrangeiros",
+      "piloto-estrangeiro",
+      "tripulante estrangeiro",
+      "tripulantes estrangeiros",
+      "tripulante-estrangeiro",
+      "calamidade",
+      "calamidades"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Tromboembolismo": {
+    "status": "em_andamento",
+    "keywords": [
+      "tromboembolismo",
+      "tromboembolismos",
+      "trombose venosa",
+      "trombose-venosa",
+      "TVP",
+      "trombose",
+      "tromboses"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Turismo": {
+    "status": "em_andamento",
+    "keywords": [
+      "turismo",
+      "turismos",
+      "fomento ao turismo",
+      "destino turístico",
+      "destino-turístico",
+      "conectividade",
+      "conectividades",
+      "turismo doméstico",
+      "turismos domésticos",
+      "turismo-doméstico"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Táxi aéreo": {
+    "status": "em_andamento",
+    "keywords": [
+      "táxi aéreo",
+      "táxis aéreos",
+      "táxi-aéreo",
+      "aerotáxi",
+      "aerotáxis",
+      "operador de táxi aéreo",
+      "operadores de táxi aéreo",
+      "táxi aéreo clandestino"
+    ]
+  },
+  "Visita Técnica": {
+    "status": "em_andamento",
+    "keywords": [
+      "visita técnica",
+      "visita-técnica",
+      "diligência externa",
+      "diligência-externa",
+      "visita parlamentar",
+      "visita-parlamentar",
+      "inspeção parlamentar",
+      "inspeção-parlamentar"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "VOEPASS": {
+    "status": "em_andamento",
+    "keywords": [
+      "VOEPASS",
+      "Voe Pass",
+      "Voe-Pass",
+      "ATR72",
+      "Vinhedo",
+      "queda de avião",
+      "quedas de avião",
+      "acidente",
+      "acidentes"
+    ],
+    "flag": "--exigir-aviacao"
+  },
+  "Voo Livre": {
+    "status": "em_andamento",
+    "keywords": [
+      "voo livre",
+      "voo-livre",
+      "asa delta",
+      "asa-delta",
+      "parapente",
+      "parapentes",
+      "paraglider",
+      "paraglideres",
+      "esporte aéreo",
+      "esportes aéreos",
+      "esporte-aéreo"
+    ],
+    "flag": "--exigir-aviacao"
   }
 }
