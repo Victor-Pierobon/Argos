@@ -20,6 +20,8 @@ slug() {
 
 echo "$(date -Iseconds) [loop_temas] iniciando"
 
+PREV_TEMA=""
+
 while true; do
   TEMA=$(python3 scripts/proximo_tema.py)
 
@@ -27,6 +29,12 @@ while true; do
     echo "$(date -Iseconds) [loop_temas] nenhum tema pendente em CHECKLIST_TEMAS.md -- loop concluído."
     break
   fi
+
+  if [ "$TEMA" == "$PREV_TEMA" ]; then
+    echo "$(date -Iseconds) [loop_temas] '$TEMA' foi escolhido de novo sem o checklist ter avançado -- a sessão anterior não completou (sem LOOP_STOP, sem erro, mas também sem commit). Parando para investigação humana, em vez de tentar de novo indefinidamente."
+    break
+  fi
+  PREV_TEMA="$TEMA"
 
   SLUG=$(slug "$TEMA")
   LOGFILE="$LOG_DIR/${SLUG}.log"
