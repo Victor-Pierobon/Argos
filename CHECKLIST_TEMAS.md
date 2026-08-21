@@ -29,7 +29,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | Balonismo | 14 |
 | [x] | Cabotagem | 18 |
 | [x] | Cancelamento de voo | 9 |
-| [ ] | Carreira da Regulação | 2 |
+| [x] | Carreira da Regulação | 2 |
 | [ ] | cobrança de tarifas de armazenagem, remoção e capatazia sobre cargas importadas e exportadas | 2 |
 | [ ] | Codeshare | 1 |
 | [ ] | Combate a Pedofilia | 2 |
