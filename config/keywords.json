@@ -635,7 +635,7 @@
     "flag": "--exigir-aviacao"
   },
   "Desembarque de cargas especiais": {
-    "status": "em_andamento",
+    "status": "concluido",
     "keywords": [
       "carga especial",
       "cargas especiais",
