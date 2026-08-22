@@ -35,7 +35,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | Combate a Pedofilia | 2 |
 | [x] | Concessões | 41 |
 | [x] | Contratação de seguro viagem INTERNACIONAL | 1 |
-| [ ] | CPI | 8 |
+| [x] | CPI (pulado -- gap estrutural, 8/8 são SF\|REQ fora de escopo, ver HANDOFF §5) | 8 |
 | [ ] | CPMI-INSS | 9 |
 | [ ] | Criação de empresa pública | 1 |
 | [ ] | Criação de Programa Especial para regularização de dívidas fiscais | 2 |
