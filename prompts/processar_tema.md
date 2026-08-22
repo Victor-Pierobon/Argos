@@ -3,15 +3,19 @@ um loop automatizado. Esta é uma sessão headless (`claude -p`), sem ninguém p
 não use `AskUserQuestion`, não peça confirmação, decida e siga (registrando a decisão no relatório se
 for uma escolha não óbvia).
 
-**Regra crítica, não negociável: NUNCA rode `main.py` (nem qualquer outro comando) em background.**
-Esta sessão é de **turno único** — quando ela termina, o processo encerra e não existe "sessão que
-continua depois" pra receber uma notificação de tarefa em background. Se você rodar `main.py` com
-`run_in_background: true` (ou equivalente) e terminar seu turno "aguardando a notificação", a sessão
-morre ali e ninguém nunca lê o resultado — nenhum relatório é gerado, nenhum commit acontece, e o driver
-bash (`loop_temas.sh`) vai achar que esse tema não foi processado e vai chamar uma sessão nova pro mesmo
-tema, reprocessando do zero (já aconteceu numa rodada de teste antes deste prompt ser corrigido). Rode
-`python3 main.py "{{TEMA}}" [flag]` **em primeiro plano, bloqueante** (sem `run_in_background`) e espere
-o comando terminar de verdade antes de seguir pros próximos passos — mesmo que leve 10-15 minutos.
+**Regra crítica, não negociável: NUNCA espere `main.py` (nem qualquer outro comando) de forma
+assíncrona — nem com `run_in_background`, nem com `Monitor`/"watcher", nem qualquer mecanismo que
+termine o turno "aguardando ser notificado depois".** Esta sessão é de **turno único** — quando ela
+termina, o processo encerra pra valer, não existe "sessão que continua depois" pra receber notificação
+nenhuma (nem de tarefa em background, nem de um Monitor armado). Se você iniciar `main.py` em background
+e/ou armar um Monitor "pra saber quando terminar" e encerrar seu turno esperando isso, a sessão morre
+ali e ninguém nunca lê o resultado — nenhum relatório é gerado, nenhum commit acontece, e o driver bash
+(`loop_temas.sh`) vai achar que esse tema não foi processado e vai chamar uma sessão nova pro mesmo tema.
+**Já aconteceu duas vezes** (uma vez via `run_in_background` no Bash, outra vez via `Monitor`/watcher —
+ambos são a mesma classe de erro: qualquer espera assíncrona é inválida numa sessão `-p` de turno único).
+Rode `python3 main.py "{{TEMA}}" [flag]` **em primeiro plano, bloqueante, com uma única chamada de
+ferramenta que só retorna quando o comando termina de verdade** — mesmo que leve 10-15 minutos. Não
+existe atalho válido pra "esperar sem bloquear" aqui.
 
 Tema desta sessão: **{{TEMA}}**
 
