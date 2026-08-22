@@ -37,7 +37,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | Contratação de seguro viagem INTERNACIONAL | 1 |
 | [x] | CPI (pulado -- gap estrutural, 8/8 são SF\|REQ fora de escopo, ver HANDOFF §5) | 8 |
 | [x] | CPMI-INSS (pulado -- gap estrutural, 9/9 são REQ fora de escopo, ver HANDOFF §5) | 9 |
-| [ ] | Criação de empresa pública | 1 |
+| [x] | Criação de empresa pública | 1 |
 | [ ] | Criação de Programa Especial para regularização de dívidas fiscais | 2 |
 | [ ] | Criação de subcomissão | 1 |
 | [ ] | Crise humanitária dos Yanomami | 1 |
