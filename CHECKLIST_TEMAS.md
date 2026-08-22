@@ -50,7 +50,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | Embraer | 1 |
 | [x] | Embratur | 2 |
 | [x] | Empresas aéreas | 12 |
-| [ ] | Enchentes no RS | 2 |
+| [x] | Enchentes no RS | 2 |
 | [ ] | Fadiga | 1 |
 | [ ] | Fingers | 3 |
 | [ ] | Fiscalização | 20 |
