@@ -49,7 +49,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | Embarque Armado | 10 |
 | [x] | Embraer | 1 |
 | [x] | Embratur | 2 |
-| [ ] | Empresas aéreas | 12 |
+| [x] | Empresas aéreas | 12 |
 | [ ] | Enchentes no RS | 2 |
 | [ ] | Fadiga | 1 |
 | [ ] | Fingers | 3 |
