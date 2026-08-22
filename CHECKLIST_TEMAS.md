@@ -47,7 +47,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | Drones | 32 |
 | [x] | Efeito Estufa | 2 |
 | [x] | Embarque Armado | 10 |
-| [ ] | Embraer | 1 |
+| [x] | Embraer | 1 |
 | [ ] | Embratur | 2 |
 | [ ] | Empresas aéreas | 12 |
 | [ ] | Enchentes no RS | 2 |
