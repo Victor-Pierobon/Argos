@@ -40,7 +40,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | Criação de empresa pública | 1 |
 | [x] | Criação de Programa Especial para regularização de dívidas fiscais | 2 |
 | [x] | Criação de subcomissão | 1 |
-| [ ] | Crise humanitária dos Yanomami | 1 |
+| [x] | Crise humanitária dos Yanomami | 1 |
 | [ ] | Desembarque de cargas especiais | 3 |
 | [ ] | Direitos do Consumidor | 14 |
 | [ ] | Direitos do Passageiro | 25 |
