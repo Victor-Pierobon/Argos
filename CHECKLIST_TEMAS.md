@@ -52,7 +52,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | Empresas aéreas | 12 |
 | [x] | Enchentes no RS | 2 |
 | [x] | Fadiga | 1 |
-| [ ] | Fingers | 3 |
+| [x] | Fingers | 3 |
 | [ ] | Fiscalização | 20 |
 | [ ] | FNAC | 18 |
 | [x] | Fora de competência (pulado -- não é tópico buscável por keyword, é marcação curatorial residual "avaliado e fora da competência da ANAC", sem vocabulário comum entre os 2 casos) | 2 |
