@@ -33,7 +33,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | cobrança de tarifas de armazenagem, remoção e capatazia sobre cargas importadas e exportadas (pulado -- gap estrutural, 2/2 são OFC/REQ fora de escopo, ver HANDOFF §5) | 2 |
 | [x] | Codeshare | 1 |
 | [x] | Combate a Pedofilia | 2 |
-| [ ] | Concessões | 41 |
+| [x] | Concessões | 41 |
 | [ ] | Contratação de seguro viagem INTERNACIONAL | 1 |
 | [ ] | CPI | 8 |
 | [ ] | CPMI-INSS | 9 |
