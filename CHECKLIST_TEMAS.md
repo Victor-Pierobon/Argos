@@ -57,7 +57,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | FNAC | 18 |
 | [x] | Fora de competência (pulado -- não é tópico buscável por keyword, é marcação curatorial residual "avaliado e fora da competência da ANAC", sem vocabulário comum entre os 2 casos) | 2 |
 | [x] | FUNGETUR | 1 |
-| [ ] | Gratuidade | 24 |
+| [x] | Gratuidade | 24 |
 | [ ] | Homenagens | 12 |
 | [ ] | Indicação de Diretor | 11 |
 | [ ] | INFRAERO | 2 |
