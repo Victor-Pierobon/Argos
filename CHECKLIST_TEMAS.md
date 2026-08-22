@@ -54,7 +54,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | Fadiga | 1 |
 | [x] | Fingers | 3 |
 | [x] | Fiscalização | 20 |
-| [ ] | FNAC | 18 |
+| [x] | FNAC | 18 |
 | [x] | Fora de competência (pulado -- não é tópico buscável por keyword, é marcação curatorial residual "avaliado e fora da competência da ANAC", sem vocabulário comum entre os 2 casos) | 2 |
 | [ ] | FUNGETUR | 1 |
 | [ ] | Gratuidade | 24 |
