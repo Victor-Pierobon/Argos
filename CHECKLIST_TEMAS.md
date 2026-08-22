@@ -39,7 +39,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | CPMI-INSS (pulado -- gap estrutural, 9/9 são REQ fora de escopo, ver HANDOFF §5) | 9 |
 | [x] | Criação de empresa pública | 1 |
 | [x] | Criação de Programa Especial para regularização de dívidas fiscais | 2 |
-| [ ] | Criação de subcomissão | 1 |
+| [x] | Criação de subcomissão | 1 |
 | [ ] | Crise humanitária dos Yanomami | 1 |
 | [ ] | Desembarque de cargas especiais | 3 |
 | [ ] | Direitos do Consumidor | 14 |
