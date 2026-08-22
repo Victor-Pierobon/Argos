@@ -728,7 +728,7 @@
     "flag": "--exigir-aviacao"
   },
   "Embarque Armado": {
-    "status": "em_andamento",
+    "status": "concluido",
     "keywords": [
       "embarque armado",
       "embarques armados",
