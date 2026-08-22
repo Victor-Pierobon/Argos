@@ -45,7 +45,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | Direitos do Consumidor | 14 |
 | [x] | Direitos do Passageiro | 25 |
 | [x] | Drones | 32 |
-| [ ] | Efeito Estufa | 2 |
+| [x] | Efeito Estufa | 2 |
 | [ ] | Embarque Armado | 10 |
 | [ ] | Embraer | 1 |
 | [ ] | Embratur | 2 |
