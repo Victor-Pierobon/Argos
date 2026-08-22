@@ -44,7 +44,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | Desembarque de cargas especiais | 3 |
 | [x] | Direitos do Consumidor | 14 |
 | [x] | Direitos do Passageiro | 25 |
-| [ ] | Drones | 32 |
+| [x] | Drones | 32 |
 | [ ] | Efeito Estufa | 2 |
 | [ ] | Embarque Armado | 10 |
 | [ ] | Embraer | 1 |
