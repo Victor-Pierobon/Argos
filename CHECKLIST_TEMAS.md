@@ -48,7 +48,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | Efeito Estufa | 2 |
 | [x] | Embarque Armado | 10 |
 | [x] | Embraer | 1 |
-| [ ] | Embratur | 2 |
+| [x] | Embratur | 2 |
 | [ ] | Empresas aéreas | 12 |
 | [ ] | Enchentes no RS | 2 |
 | [ ] | Fadiga | 1 |
