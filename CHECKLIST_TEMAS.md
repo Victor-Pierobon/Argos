@@ -34,7 +34,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | Codeshare | 1 |
 | [x] | Combate a Pedofilia | 2 |
 | [x] | Concessões | 41 |
-| [ ] | Contratação de seguro viagem INTERNACIONAL | 1 |
+| [x] | Contratação de seguro viagem INTERNACIONAL | 1 |
 | [ ] | CPI | 8 |
 | [ ] | CPMI-INSS | 9 |
 | [ ] | Criação de empresa pública | 1 |
