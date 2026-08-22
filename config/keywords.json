@@ -850,7 +850,7 @@
       "poderes de polícia",
       "ANAC"
     ],
-    "flag": "--exigir-aviacao"
+    "flag": "--exigir-anac"
   },
   "FNAC": {
     "status": "em_andamento",
