@@ -51,7 +51,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | Embratur | 2 |
 | [x] | Empresas aéreas | 12 |
 | [x] | Enchentes no RS | 2 |
-| [ ] | Fadiga | 1 |
+| [x] | Fadiga | 1 |
 | [ ] | Fingers | 3 |
 | [ ] | Fiscalização | 20 |
 | [ ] | FNAC | 18 |
