@@ -17,14 +17,20 @@ Tema desta sessão: **{{TEMA}}**
 
 ## Antes de fazer qualquer coisa
 
-1. Leia `HANDOFF.md` inteiro, especialmente §3 (metodologia), §5 (gaps conhecidos) e §9 (automação em
-   loop — é o passo a passo exato que você deve seguir agora, passos 1-10).
-2. Leia `README.md` seção 3 (flags) e 4 (adicionar tema).
+**Custo importa nesta automação** (regra do usuário, 2026-08-21: o loop já bateu o teto de uso da conta
+em ~4 temas) — leia só o necessário, não o arquivo inteiro por hábito:
+
+1. De `HANDOFF.md`, leia **só** §3-B (critérios de aprovação/reprovação, item 4) e §5 (gaps conhecidos)
+   — use `grep`/`Read` com offset por seção, não leia o arquivo inteiro (§2, §4, §6 são histórico não
+   necessário para processar um tema novo). O passo a passo desta automação já está resumido abaixo,
+   não precisa reler §9 de novo.
+2. **Não precisa ler `README.md`** — a decisão de flag/keywords já está pronta (ver passo 2/3 abaixo).
 3. Confirme em `CHECKLIST_TEMAS.md` que a linha do tema `{{TEMA}}` ainda está `[ ]` — se já estiver
    `[x]`, pare, não faça nada, não é seu trabalho (outra sessão já processou; isso indicaria uma
    corrida entre sessões, deixe rastro escrevendo em `LOOP_STOP` com esse motivo).
 4. Confirme em `config/keywords.json` que o tema não está `"status": "concluido"` sem `--force` — se
-   estiver `concluido`, mesmo alerta do item 3.
+   estiver `concluido`, mesmo alerta do item 3. Ao ler essa entrada, prefira `grep -A 30 "\"{{TEMA}}\""`
+   em vez de carregar o JSON inteiro (arquivo grande, 116 temas).
 
 ## Execute HANDOFF.md §9, passos 1-10, para este tema
 
@@ -46,12 +52,21 @@ resuma de cabeça, releia se tiver dúvida):
 - Passo 5: **se o piloto tiver mais de 1000 linhas, escreva `LOOP_STOP` na raiz do projeto com o motivo
   e encerre a sessão sem curar** — regra fixa, não negociável nesta sessão.
 - Passo 6: curadoria autônoma (critérios em HANDOFF §3-B item 4), blocos de 150 se for grande, tudo
-  nesta mesma sessão.
+  nesta mesma sessão. **Poupe tokens em blocos grandes e homogêneos**: se dezenas de linhas batem só por
+  uma keyword genérica (ex. "reembolso" sozinho) e claramente pertencem ao mesmo padrão de ruído (mesmo
+  assunto fora do tema), não precisa narrar cada ementa individualmente — confira uma amostra pra validar
+  o padrão (zero falso-negativo, mesmo espírito do pré-filtro validado de HANDOFF §3-B item 3) e reprove
+  o bloco com um motivo compartilhado. Continue lendo linha a linha só onde há ambiguidade real.
 - Passo 7: mesclar aprovados na Definitiva (`Monitoramento_ANAC_Definitivo.xlsx`), dedup por
   `(Chave Proposição, Tema)`.
 - Passo 8: marcar `"status": "concluido"` em `config/keywords.json` e `[x]` em `CHECKLIST_TEMAS.md`.
-- Passo 9: gerar `relatorios/<Tema-sem-espacos-acentos>.md` — **cada falso-positivo precisa do motivo
-  concreto da exclusão**, não uma categoria genérica.
+- Passo 9: gerar `relatorios/<Tema-sem-espacos-acentos>.md` — **formato compacto, não repita a mesma
+  frase-motivo numa tabela linha a linha.** Para cada padrão de falso-positivo: escreva o motivo
+  específico **uma vez**, em prosa, e liste as `Chave Proposição` daquele padrão em bloco compacto
+  (vírgula ou lista simples, sem repetir a frase a cada item). Só use uma linha própria com motivo
+  individual para casos que não se encaixam em nenhum padrão comum. O objetivo (usuário quer entender o
+  porquê de cada exclusão) continua valendo — só não é necessário pagar o custo de repetir a mesma frase
+  dezenas de vezes quando o motivo é idêntico para o grupo inteiro.
 - Passo 10: um commit git com `config/keywords.json`, `CHECKLIST_TEMAS.md` e o relatório novo.
 
 ## Guardrails (não fazer, mesmo que pareça conveniente)
