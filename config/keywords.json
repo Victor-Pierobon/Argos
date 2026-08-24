@@ -1053,7 +1053,7 @@
       "dados-abertos",
       "ANAC"
     ],
-    "flag": "--exigir-aviacao"
+    "flag": "--exigir-anac"
   },
   "Lei Ingride Guimarães": {
     "status": "em_andamento",
