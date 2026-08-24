@@ -60,7 +60,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | Gratuidade | 24 |
 | [x] | Homenagens (pulado -- gap estrutural, 12/12 são REQ/OFC/RQS fora de escopo, ver HANDOFF §5) | 12 |
 | [x] | Indicação de Diretor | 11 |
-| [ ] | INFRAERO | 2 |
+| [x] | INFRAERO | 2 |
 | [ ] | Infraestrutura | 7 |
 | [ ] | Instalações Aeroportuárias | 8 |
 | [ ] | Instituição de Protocolo Nacional de Controle de Aeronaves de Alto Risco Estratégico (PNCAARE) | 1 |
