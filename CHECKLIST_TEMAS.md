@@ -65,7 +65,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | Instalações Aeroportuárias | 8 |
 | [x] | Instituição de Protocolo Nacional de Controle de Aeronaves de Alto Risco Estratégico (PNCAARE) | 1 |
 | [x] | IPVA de aeronaves | 6 |
-| [ ] | Isenção das taxas de pouso, taxa de permanência e taxa de pátio, | 1 |
+| [x] | Isenção das taxas de pouso, taxa de permanência e taxa de pátio, | 1 |
 | [ ] | Isenções e incentivos fiscais  - CIAS AÉREAS | 1 |
 | [ ] | LAI | 4 |
 | [ ] | Lei Ingride Guimarães | 3 |
