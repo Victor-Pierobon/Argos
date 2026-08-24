@@ -62,7 +62,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | Indicação de Diretor | 11 |
 | [x] | INFRAERO | 2 |
 | [x] | Infraestrutura | 7 |
-| [ ] | Instalações Aeroportuárias | 8 |
+| [x] | Instalações Aeroportuárias | 8 |
 | [ ] | Instituição de Protocolo Nacional de Controle de Aeronaves de Alto Risco Estratégico (PNCAARE) | 1 |
 | [ ] | IPVA de aeronaves | 6 |
 | [ ] | Isenção das taxas de pouso, taxa de permanência e taxa de pátio, | 1 |
