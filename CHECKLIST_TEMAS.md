@@ -58,7 +58,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | Fora de competência (pulado -- não é tópico buscável por keyword, é marcação curatorial residual "avaliado e fora da competência da ANAC", sem vocabulário comum entre os 2 casos) | 2 |
 | [x] | FUNGETUR | 1 |
 | [x] | Gratuidade | 24 |
-| [ ] | Homenagens | 12 |
+| [x] | Homenagens (pulado -- gap estrutural, 12/12 são REQ/OFC/RQS fora de escopo, ver HANDOFF §5) | 12 |
 | [ ] | Indicação de Diretor | 11 |
 | [ ] | INFRAERO | 2 |
 | [ ] | Infraestrutura | 7 |
