@@ -913,7 +913,8 @@
     "flag": "--exigir-aviacao"
   },
   "Indicação de Diretor": {
-    "status": "em_andamento",
+    "status": "concluido",
+    "flag": "--exigir-anac",
     "keywords": [
       "indicação de diretor",
       "indicações de diretor",
@@ -928,8 +929,7 @@
       "ANAC",
       "agência reguladora",
       "agência-reguladora"
-    ],
-    "flag": "--exigir-aviacao"
+    ]
   },
   "INFRAERO": {
     "status": "em_andamento",

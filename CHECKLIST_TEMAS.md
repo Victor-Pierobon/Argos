@@ -59,7 +59,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | FUNGETUR | 1 |
 | [x] | Gratuidade | 24 |
 | [x] | Homenagens (pulado -- gap estrutural, 12/12 são REQ/OFC/RQS fora de escopo, ver HANDOFF §5) | 12 |
-| [ ] | Indicação de Diretor | 11 |
+| [x] | Indicação de Diretor | 11 |
 | [ ] | INFRAERO | 2 |
 | [ ] | Infraestrutura | 7 |
 | [ ] | Instalações Aeroportuárias | 8 |
