@@ -67,7 +67,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | IPVA de aeronaves | 6 |
 | [x] | Isenção das taxas de pouso, taxa de permanência e taxa de pátio, | 1 |
 | [x] | Isenções e incentivos fiscais  - CIAS AÉREAS | 1 |
-| [ ] | LAI | 4 |
+| [x] | LAI | 4 |
 | [ ] | Lei Ingride Guimarães | 3 |
 | [ ] | Low Cost | 1 |
 | [ ] | Marcação de assento | 10 |
