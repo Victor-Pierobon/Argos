@@ -75,7 +75,13 @@ resuma de cabeça, releia se tiver dúvida):
 
 ## Guardrails (não fazer, mesmo que pareça conveniente)
 
-- Não usar `git push`, `git reset --hard`, `git checkout --force`, nem tocar em branches.
+- Não usar `git push`, `git reset --hard`, `git checkout --force`, `git clean` (nenhuma variante, nem
+  `-n`/dry-run confundido com real), nem tocar em branches. Isso vale mesmo que `git status` mostre
+  `logs_loop/` ou outra pasta como untracked e pareça "lixo pra limpar" -- **não é seu trabalho limpar
+  isso, e já aconteceu de uma sessão apagar `logs_loop/` inteira (inclusive o próprio log que estava
+  escrevendo, causando exit 1) tentando "arrumar" o repo antes de commitar.** Só dê `git add` nos
+  arquivos específicos do passo 10 (`config/keywords.json`, `CHECKLIST_TEMAS.md`, o relatório novo) --
+  nunca `git add -A` nem `git add .`.
 - Não rodar `main.py` com `--force` (isso reprocessaria um tema já concluído por engano).
 - Não editar `Monitoramento_ANAC_Definitivo.xlsx` fora do fluxo de merge por nome de coluna descrito em
   HANDOFF §3-B item 7.

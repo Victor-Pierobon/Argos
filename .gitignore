@@ -3,7 +3,11 @@ cache/
 __pycache__/
 **/__pycache__/
 
-# Logs de execução
+# Logs de execução (inclui LOOP_STOP_*.txt movidos pra cá, não só *.log --
+# por isso a pasta inteira, não só a extensão: precisa nunca aparecer como
+# untracked em `git status`, senão uma sessão do loop pode confundir com lixo
+# e rodar `git clean` nela -- ver guardrail em prompts/processar_tema.md)
+logs_loop/
 *.log
 
 # Documentação interna de handoff entre sessões (histórico de decisões de trabalho,
