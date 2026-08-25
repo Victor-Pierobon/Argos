@@ -70,7 +70,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | LAI | 4 |
 | [x] | Lei Ingride Guimarães | 3 |
 | [x] | Low Cost | 1 |
-| [ ] | Marcação de assento | 10 |
+| [x] | Marcação de assento | 10 |
 | [x] | Moçao de Aplausos/Louvor (pulado -- gap estrutural, 3/3 OFC fora de escopo, ver HANDOFF §5) | 3 |
 | [x] | Moçao de Repúdio (pulado -- gap estrutural, 5/5 OFC fora de escopo, ver HANDOFF §5) | 5 |
 | [x] | Moção de Apelo (pulado -- gap estrutural, 6/6 OFC fora de escopo, ver HANDOFF §5) | 6 |
