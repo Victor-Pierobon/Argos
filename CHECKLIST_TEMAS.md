@@ -75,7 +75,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | Moçao de Repúdio (pulado -- gap estrutural, 5/5 OFC fora de escopo, ver HANDOFF §5) | 5 |
 | [x] | Moção de Apelo (pulado -- gap estrutural, 6/6 OFC fora de escopo, ver HANDOFF §5) | 6 |
 | [x] | Operação Rastreio | 1 |
-| [ ] | Organização de grandes eventos | 3 |
+| [x] | Organização de grandes eventos | 3 |
 | [ ] | Orçamento | 27 |
 | [ ] | Paraquedismo | 1 |
 | [ ] | Passageiro indisciplinado | 7 |
