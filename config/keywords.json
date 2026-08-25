@@ -1295,7 +1295,7 @@
     "flag": "--exigir-aviacao"
   },
   "Pouso da aeronave estrangeira": {
-    "status": "em_andamento",
+    "status": "concluido",
     "keywords": [
       "aeronave estrangeira",
       "aeronaves estrangeiras",
