@@ -77,7 +77,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | Operação Rastreio | 1 |
 | [x] | Organização de grandes eventos | 3 |
 | [x] | Orçamento | 27 |
-| [ ] | Paraquedismo | 1 |
+| [x] | Paraquedismo | 1 |
 | [ ] | Passageiro indisciplinado | 7 |
 | [ ] | Passagem Aérea | 44 |
 | [ ] | PATEN | 3 |
