@@ -81,7 +81,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | Passageiro indisciplinado | 7 |
 | [x] | Passagem Aérea | 44 |
 | [x] | PATEN | 3 |
-| [ ] | Perda de bem | 1 |
+| [x] | Perda de bem | 1 |
 | [ ] | PERSE | 3 |
 | [ ] | Pessoas desaparecidas | 1 |
 | [ ] | Plano de trabalho do MPOR | 4 |
