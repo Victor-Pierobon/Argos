@@ -79,7 +79,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | Orçamento | 27 |
 | [x] | Paraquedismo | 1 |
 | [x] | Passageiro indisciplinado | 7 |
-| [ ] | Passagem Aérea | 44 |
+| [x] | Passagem Aérea | 44 |
 | [ ] | PATEN | 3 |
 | [ ] | Perda de bem | 1 |
 | [ ] | PERSE | 3 |

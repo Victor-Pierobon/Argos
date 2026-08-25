@@ -1190,7 +1190,7 @@
     "flag": "--exigir-aviacao"
   },
   "Passagem Aérea": {
-    "status": "em_andamento",
+    "status": "concluido",
     "keywords": [
       "passagem aérea",
       "passagens aéreas",
@@ -1213,10 +1213,18 @@
       "câmbios de passagem",
       "transferência de bilhete",
       "transferências de bilhete",
+      "transferência do bilhete",
+      "transferências do bilhete",
       "alteração de voo",
       "alterações de voo",
       "preço de passagem",
-      "preços de passagem"
+      "preços de passagem",
+      "não se apresentar para o voo",
+      "não se apresentar para embarque",
+      "não embarcar no voo de ida",
+      "não tenha embarcado no voo",
+      "passagem não utilizada",
+      "passagens não utilizadas"
     ],
     "flag": "--exigir-aviacao"
   },
