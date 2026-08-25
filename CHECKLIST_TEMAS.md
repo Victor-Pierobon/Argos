@@ -84,7 +84,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | Perda de bem | 1 |
 | [x] | PERSE | 3 |
 | [x] | Pessoas desaparecidas | 1 |
-| [ ] | Plano de trabalho do MPOR | 4 |
+| [x] | Plano de trabalho do MPOR | 4 |
 | [x] | Plano Diretor (pulado -- gap estrutural, 3/3 OFC fora de escopo, ver HANDOFF §5) | 3 |
 | [ ] | Pouso da aeronave estrangeira | 43 |
 | [ ] | Pouso e decolagem na Amazônia Legal | 4 |
