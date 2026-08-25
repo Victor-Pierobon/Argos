@@ -1155,7 +1155,7 @@
       "cortes de orçamento",
       "ANAC"
     ],
-    "flag": "--exigir-aviacao"
+    "flag": "--exigir-anac"
   },
   "Paraquedismo": {
     "status": "em_andamento",
