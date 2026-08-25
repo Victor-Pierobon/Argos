@@ -82,7 +82,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | Passagem Aérea | 44 |
 | [x] | PATEN | 3 |
 | [x] | Perda de bem | 1 |
-| [ ] | PERSE | 3 |
+| [x] | PERSE | 3 |
 | [ ] | Pessoas desaparecidas | 1 |
 | [ ] | Plano de trabalho do MPOR | 4 |
 | [x] | Plano Diretor (pulado -- gap estrutural, 3/3 OFC fora de escopo, ver HANDOFF §5) | 3 |
