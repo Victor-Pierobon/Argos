@@ -80,7 +80,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | Paraquedismo | 1 |
 | [x] | Passageiro indisciplinado | 7 |
 | [x] | Passagem Aérea | 44 |
-| [ ] | PATEN | 3 |
+| [x] | PATEN | 3 |
 | [ ] | Perda de bem | 1 |
 | [ ] | PERSE | 3 |
 | [ ] | Pessoas desaparecidas | 1 |
