@@ -69,7 +69,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | Isenções e incentivos fiscais  - CIAS AÉREAS | 1 |
 | [x] | LAI | 4 |
 | [x] | Lei Ingride Guimarães | 3 |
-| [ ] | Low Cost | 1 |
+| [x] | Low Cost | 1 |
 | [ ] | Marcação de assento | 10 |
 | [x] | Moçao de Aplausos/Louvor (pulado -- gap estrutural, 3/3 OFC fora de escopo, ver HANDOFF §5) | 3 |
 | [x] | Moçao de Repúdio (pulado -- gap estrutural, 5/5 OFC fora de escopo, ver HANDOFF §5) | 5 |
