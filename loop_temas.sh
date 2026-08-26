@@ -41,7 +41,10 @@ while true; do
 
   echo "$(date -Iseconds) [loop_temas] processando: $TEMA (log: $LOGFILE)"
 
-  PROMPT=$(sed "s/{{TEMA}}/$TEMA/g" "$PROMPT_TEMPLATE")
+  # substituição via bash (não sed): nomes de tema podem conter "/" (ex. "PPA 2024/2027",
+  # "Tarifas/Taxas"), o que quebra "s/{{TEMA}}/$TEMA/g" por colidir com o delimitador do sed.
+  PROMPT_RAW=$(<"$PROMPT_TEMPLATE")
+  PROMPT="${PROMPT_RAW//\{\{TEMA\}\}/$TEMA}"
 
   claude -p "$PROMPT" \
     --permission-mode bypassPermissions \
