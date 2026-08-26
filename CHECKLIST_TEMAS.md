@@ -87,7 +87,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | Plano de trabalho do MPOR | 4 |
 | [x] | Plano Diretor (pulado -- gap estrutural, 3/3 OFC fora de escopo, ver HANDOFF §5) | 3 |
 | [x] | Pouso da aeronave estrangeira | 43 |
-| [ ] | Pouso e decolagem na Amazônia Legal | 4 |
+| [x] | Pouso e decolagem na Amazônia Legal | 4 |
 | [ ] | PPA 2024/2027 | 1 |
 | [ ] | Prestação de Serviço Público | 2 |
 | [ ] | Processos Judiciais | 10 |
