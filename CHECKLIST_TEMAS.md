@@ -91,7 +91,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | PPA 2024/2027 (0/78 aprovados, ver relatório) | 1 |
 | [x] | Prestação de Serviço Público | 2 |
 | [x] | Processos Judiciais | 10 |
-| [ ] | PROCON | 1 |
+| [x] | PROCON | 1 |
 | [ ] | Programa de Fidelidade/Milhagem | 14 |
 | [ ] | Programa VOA BRASIL | 7 |
 | [ ] | Proibição de celelares para funcionários | 2 |
