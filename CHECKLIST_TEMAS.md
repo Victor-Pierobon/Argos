@@ -93,7 +93,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | Processos Judiciais | 10 |
 | [x] | PROCON | 1 |
 | [x] | Programa de Fidelidade/Milhagem | 14 |
-| [ ] | Programa VOA BRASIL | 7 |
+| [x] | Programa VOA BRASIL | 7 |
 | [ ] | Proibição de celelares para funcionários | 2 |
 | [ ] | Proteção à Mulher | 2 |
 | [ ] | Quantitativo de pessoal ANAC | 1 |
