@@ -1371,7 +1371,7 @@
       "tutelas",
       "ANAC"
     ],
-    "flag": "--exigir-aviacao"
+    "flag": "--exigir-anac"
   },
   "PROCON": {
     "status": "em_andamento",
