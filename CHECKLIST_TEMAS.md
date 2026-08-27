@@ -96,7 +96,7 @@ Legenda: `[x]` = tema já processado pelo pipeline (keywords em `config/keywords
 | [x] | Programa VOA BRASIL | 7 |
 | [x] | Proibição de celelares para funcionários | 2 |
 | [x] | Proteção à Mulher | 2 |
-| [ ] | Quantitativo de pessoal ANAC | 1 |
+| [x] | Quantitativo de pessoal ANAC | 1 |
 | [ ] | Querosene de Aviação (QAV) | 6 |
 | [ ] | RBAC 153 e 154 | 3 |
 | [ ] | Reforma Tributária | 7 |
